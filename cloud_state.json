@@ -1,11 +1,11 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-11-29T10:34:46.673Z",
-  "timestamp": 1795948486315,
+  "exportedAt": "2026-11-29T10:34:53.668Z",
+  "timestamp": 1795948493314,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
-    "cnt_hergun": 1795948486314,
+    "cnt_hergun": 1795948493313,
     "cnt_pazar": 1795352462861,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
@@ -1883,11 +1883,11 @@
   "countData": {
     "hergun": {
       "hg_2": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "hg_1": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "hg_3": {
@@ -1895,27 +1895,27 @@
         "notes": ""
       },
       "hg_4": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "hg_5": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "hg_6": {
-        "qty": 2,
+        "qty": "2",
         "notes": ""
       },
       "hg_7": {
-        "qty": 6,
+        "qty": "6",
         "notes": ""
       },
       "hg_8": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "hg_10": {
-        "qty": 2,
+        "qty": "2",
         "notes": ""
       },
       "hg_11": {
@@ -1927,7 +1927,7 @@
         "notes": ""
       },
       "hg_14": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_15": {
@@ -1943,7 +1943,7 @@
         "notes": ""
       },
       "hg_16": {
-        "qty": "16",
+        "qty": 13,
         "notes": ""
       },
       "cust_kabak": {
