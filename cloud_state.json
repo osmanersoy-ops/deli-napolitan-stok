@@ -1,12 +1,12 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-11-29T10:59:03.627Z",
-  "timestamp": 1795949943575,
+  "exportedAt": "2026-11-29T10:59:05.277Z",
+  "timestamp": 1795949944245,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1795948664528,
-    "cnt_pazar": 1795949943574,
+    "cnt_pazar": 1795949944245,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
     "wsm_pazartesi": 1792967245661,
@@ -2081,7 +2081,7 @@
         "notes": ""
       },
       "cust_yaprak_jelatin": {
-        "qty": 2,
+        "qty": 3,
         "notes": ""
       },
       "cust_cubuk_vanilya": {
