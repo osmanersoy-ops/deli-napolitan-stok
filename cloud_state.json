@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T18:37:48.001Z",
-  "timestamp": 1796150267797,
+  "exportedAt": "2026-12-01T18:37:54.416Z",
+  "timestamp": 1796150274211,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1796127112314,
@@ -160,7 +160,7 @@
     "shf_emp_selim_pazartesi": 1796150267791,
     "shf_emp_selim_sali": 1793904518689,
     "shf_emp_selim_carsamba": 1793904518689,
-    "shf_emp_selim_persembe": 1795422008719,
+    "shf_emp_selim_persembe": 1796150274205,
     "shf_emp_selim_cuma": 1793904518689,
     "shf_emp_selim_cumartesi": 1793904518689,
     "shf_emp_selim_pazar": 1793904518689,
@@ -199,7 +199,7 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "shf": 1796150267791,
+    "shf": 1796150274205,
     "cnt_metro": 1794144391783,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_cust_patates": 1794358779227,
@@ -5024,7 +5024,7 @@
         "end": "20:00"
       },
       "persembe": {
-        "isOff": true,
+        "isOff": false,
         "start": "15:30",
         "end": "22:30"
       },
@@ -5307,7 +5307,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1796150267791,
+  "shiftTimestamp": 1796150274205,
   "countLists": [
     {
       "id": "hergun",
