@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T13:33:16.804Z",
-  "timestamp": 1796131996344,
+  "exportedAt": "2026-12-01T13:33:33.048Z",
+  "timestamp": 1796132013030,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796127112314,
@@ -218,7 +218,7 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1796131996343,
+    "cnt_pazartesi_sarf": 1796132013030,
     "ot": 1795727207821,
     "rdoc_acilis": 1795436248911,
     "rdoc_kapanis": 1795438335859,
@@ -2556,7 +2556,7 @@
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_deterjan": {
-        "qty": "4",
+        "qty": 7,
         "notes": ""
       },
       "cust_sikma_torbasi_krema_torbasi": {
