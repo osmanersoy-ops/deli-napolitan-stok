@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T13:30:30.439Z",
-  "timestamp": 1796131828769,
+  "exportedAt": "2026-12-01T13:30:42.963Z",
+  "timestamp": 1796131842958,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796127112314,
@@ -218,7 +218,7 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1796130893686,
+    "cnt_pazartesi_sarf": 1796131842958,
     "ot": 1795727207821,
     "rdoc_acilis": 1795436248911,
     "rdoc_kapanis": 1795438335859,
@@ -3488,7 +3488,7 @@
     "metro": 1794144391783,
     "sali": 1795605384816,
     "persembe": 1795112129354,
-    "pazartesi_sarf": 1796130893686
+    "pazartesi_sarf": 1796131842958
   },
   "lastProductCounts": {
     "pz_1": {
@@ -3764,27 +3764,27 @@
     "cust_bulasik_makinesi_konsantre_deterjan": {
       "qty": "4",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_bulasik_makinesi_konsantre_parlatici": {
       "qty": "4",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_aluminyum_folyo": {
       "qty": "0",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_firin_kagidi": {
       "qty": "0",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_strec_film": {
       "qty": "4",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_buzdolabi_poseti": {
       "qty": "0.5",
@@ -3794,12 +3794,12 @@
     "cust_kagit_havlu_i_cten_cekmeli": {
       "qty": "2",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_sikma_torbasi_krema_torbasi": {
       "qty": "0",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "sl_1": {
       "qty": "9",
@@ -4064,7 +4064,7 @@
     "cust_eldiven": {
       "qty": "1",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1796130893686
+      "updatedAt": 1796131842958
     },
     "cust_donuk_ispanak": {
       "qty": "1.5",
