@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T12:11:52.322Z",
-  "timestamp": 1796127112314,
+  "exportedAt": "2026-12-01T12:11:56.988Z",
+  "timestamp": 1796127116385,
   "deviceId": "dev_9hg13jx_mw7v2jf7",
   "moduleTimestamps": {
     "cnt_hergun": 1796127112314,
@@ -1971,18 +1971,18 @@
       },
       "hg_20": {
         "qty": "1",
-        "notes": "Mehmet beyin ellerine sağlık "
+        "notes": "Mehmet beyin ellerine sağlık"
       },
       "hg_19": {
         "qty": "1.5",
         "notes": ""
       },
       "hg_22": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_23": {
-        "qty": 2.5,
+        "qty": "2.5",
         "notes": ""
       },
       "hg_24": {
@@ -2022,7 +2022,7 @@
         "notes": ""
       },
       "cust_izgaralanmis_kabak": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "cust_patates": {
@@ -2665,18 +2665,18 @@
       },
       "hg_20": {
         "qty": "1",
-        "notes": "Mehmet beyin ellerine sağlık "
+        "notes": "Mehmet beyin ellerine sağlık"
       },
       "hg_19": {
         "qty": "1.5",
         "notes": ""
       },
       "hg_22": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_23": {
-        "qty": 2.5,
+        "qty": "2.5",
         "notes": ""
       },
       "hg_24": {
@@ -2716,7 +2716,7 @@
         "notes": ""
       },
       "cust_izgaralanmis_kabak": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "cust_patates": {
@@ -3641,12 +3641,12 @@
       "updatedAt": 1796127112314
     },
     "hg_22": {
-      "qty": 1.5,
+      "qty": "1.5",
       "dayId": "hergun",
       "updatedAt": 1796127112314
     },
     "hg_23": {
-      "qty": 2.5,
+      "qty": "2.5",
       "dayId": "hergun",
       "updatedAt": 1796127112314
     },
@@ -3736,7 +3736,7 @@
       "updatedAt": 1796127112314
     },
     "cust_izgaralanmis_kabak": {
-      "qty": 0.5,
+      "qty": "0.5",
       "dayId": "hergun",
       "updatedAt": 1796127112314
     },
