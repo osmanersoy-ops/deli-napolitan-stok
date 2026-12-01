@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T13:14:33.355Z",
-  "timestamp": 1796130603031,
+  "exportedAt": "2026-12-01T13:14:53.693Z",
+  "timestamp": 1796130893686,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796127112314,
@@ -218,7 +218,7 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1796130603030,
+    "cnt_pazartesi_sarf": 1796130893686,
     "ot": 1795727207821,
     "rdoc_acilis": 1795436248911,
     "rdoc_kapanis": 1795438335859,
@@ -2552,7 +2552,7 @@
         "notes": ""
       },
       "cust_firin_kagidi": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_deterjan": {
@@ -2564,11 +2564,11 @@
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_parlatici": {
-        "qty": 4,
+        "qty": "4",
         "notes": ""
       },
       "cust_kagit_havlu_i_cten_cekmeli": {
-        "qty": 2,
+        "qty": "2",
         "notes": ""
       },
       "cust_eldiven": {
@@ -3242,19 +3242,19 @@
         "notes": ""
       },
       "cust_aluminyum_folyo": {
-        "qty": "1",
+        "qty": "0",
         "notes": ""
       },
       "cust_firin_kagidi": {
-        "qty": "1",
+        "qty": "0",
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_deterjan": {
-        "qty": "3",
+        "qty": "4",
         "notes": ""
       },
       "cust_sikma_torbasi_krema_torbasi": {
-        "qty": "0.5",
+        "qty": "0",
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_parlatici": {
@@ -3262,7 +3262,7 @@
         "notes": ""
       },
       "cust_kagit_havlu_i_cten_cekmeli": {
-        "qty": "8",
+        "qty": "2",
         "notes": ""
       },
       "cust_eldiven": {
@@ -3488,7 +3488,7 @@
     "metro": 1794144391783,
     "sali": 1795605384816,
     "persembe": 1795112129354,
-    "pazartesi_sarf": 1795433648432
+    "pazartesi_sarf": 1796130893686
   },
   "lastProductCounts": {
     "pz_1": {
@@ -3762,29 +3762,29 @@
       "updatedAt": 1795950010573
     },
     "cust_bulasik_makinesi_konsantre_deterjan": {
-      "qty": "0",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "4",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "cust_bulasik_makinesi_konsantre_parlatici": {
-      "qty": "3",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "4",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "cust_aluminyum_folyo": {
-      "qty": "1",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "0",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "cust_firin_kagidi": {
-      "qty": "1",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "0",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "cust_strec_film": {
-      "qty": "3",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "4",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "cust_buzdolabi_poseti": {
       "qty": "0.5",
@@ -3792,14 +3792,14 @@
       "updatedAt": 1795950010573
     },
     "cust_kagit_havlu_i_cten_cekmeli": {
-      "qty": "4",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "2",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "cust_sikma_torbasi_krema_torbasi": {
-      "qty": "0.5",
-      "dayId": "pazar",
-      "updatedAt": 1795950010573
+      "qty": "0",
+      "dayId": "pazartesi_sarf",
+      "updatedAt": 1796130893686
     },
     "sl_1": {
       "qty": "9",
@@ -4062,9 +4062,9 @@
       "updatedAt": 1795950010573
     },
     "cust_eldiven": {
-      "qty": 1,
+      "qty": "1",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1795433648432
+      "updatedAt": 1796130893686
     },
     "cust_donuk_ispanak": {
       "qty": "1.5",
