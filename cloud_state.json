@@ -1,11 +1,11 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T12:10:49.842Z",
-  "timestamp": 1796127049833,
+  "exportedAt": "2026-12-01T12:10:52.217Z",
+  "timestamp": 1796127051863,
   "deviceId": "dev_9hg13jx_mw7v2jf7",
   "moduleTimestamps": {
-    "cnt_hergun": 1796127049833,
+    "cnt_hergun": 1796127051863,
     "cnt_pazar": 1795950010573,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
@@ -1971,7 +1971,7 @@
       },
       "hg_20": {
         "qty": "1",
-        "notes": "Mehmet beyin"
+        "notes": "Mehmet beyin ellerine sqğlık"
       },
       "hg_19": {
         "qty": "1.5",
