@@ -1,14 +1,15 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-01T15:55:40.539Z",
-  "timestamp": 1796140539935,
-  "deviceId": "dev_s9qugaf_mvlewwd5",
+  "exportedAt": "2026-12-01T18:37:48.001Z",
+  "timestamp": 1796150267797,
+  "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1796127112314,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
     "cnt_pazar": 1795950010573,
+    "sd": 1792967388152,
     "wsm_pazartesi": 1792967245661,
     "wsm_sali": 1792967395559,
     "wsm_carsamba": 1792967410608,
@@ -17,11 +18,12 @@
     "wsm_cumartesi": 1792967445208,
     "wsm_pazar": 1792967460558,
     "wsm": 1792967462680,
-    "sd": 1792967388152,
     "sup": 1794358565096,
     "prod_cust_kabak": 1792969316562,
     "prod_cust_sili_biber": 1792967808268,
     "prod_cust_jumbo_karides": 1792968827915,
+    "prod_cust_baby_karides": 1793811910712,
+    "prod_cust_i_c_midye": 1793811902261,
     "prod_cust_dana_brisket_fume": 1792968037845,
     "prod_cust_dana_dil_fume": 1792968059064,
     "prod_cust_tiramisu": 1795134443638,
@@ -125,8 +127,6 @@
     "prod_pr_12": 1792970300896,
     "prod_pz_16": 1792969462468,
     "prod_pz_14": 1795134283056,
-    "prod_cust_baby_karides": 1793811910712,
-    "prod_cust_i_c_midye": 1793811902261,
     "prod_pz_7": 1792969243614,
     "prod_pz_2": 1792969249064,
     "prod_pz_9": 1792969253280,
@@ -157,7 +157,7 @@
     "shf_emp_osman_cuma": 1793904518689,
     "shf_emp_osman_cumartesi": 1793904518689,
     "shf_emp_osman_pazar": 1793904518689,
-    "shf_emp_selim_pazartesi": 1795422001175,
+    "shf_emp_selim_pazartesi": 1796150267791,
     "shf_emp_selim_sali": 1793904518689,
     "shf_emp_selim_carsamba": 1793904518689,
     "shf_emp_selim_persembe": 1795422008719,
@@ -178,7 +178,6 @@
     "shf_emp_begum_cuma": 1793904518689,
     "shf_emp_begum_cumartesi": 1794179537864,
     "shf_emp_begum_pazar": 1793904518689,
-    "shf": 1796043394477,
     "shf_emp_alican_pazartesi": 1795422047783,
     "shf_emp_alican_sali": 1795422051455,
     "shf_emp_alican_carsamba": 1795602639156,
@@ -200,28 +199,29 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "cl": 1795134704271,
-    "mnt": 1795618456068,
-    "ot": 1795727207821,
-    "rdoc_acilis": 1795436248911,
-    "rdoc_kapanis": 1795438335859,
+    "shf": 1796150267791,
+    "cnt_metro": 1794144391783,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_cust_patates": 1794358779227,
+    "prod_hg_26": 1794358192908,
+    "prod_hg_21": 1794358724406,
+    "rtag": 1795347901369,
+    "crec": 1795347901368,
+    "cnt_persembe": 1795112129354,
+    "cl": 1795134704271,
+    "mnt": 1795618456068,
     "prod_cust_eldiven": 1795134187189,
-    "prod_cust_donuk_ispanak": 1795134625648,
     "prod_hg_27": 1795134387306,
     "prod_hg_24": 1795134391306,
+    "prod_cust_donuk_ispanak": 1795134625648,
     "prod_hg_29": 1795134402206,
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "prod_hg_26": 1794358192908,
-    "prod_hg_21": 1794358724406,
-    "cnt_persembe": 1795112129354,
-    "cnt_metro": 1794144391783,
+    "rdoc_acilis": 1795436248911,
+    "rdoc_kapanis": 1795438335859,
     "cnt_pazartesi_sarf": 1796132037271,
-    "rtag": 1795347901369,
-    "crec": 1795347901368,
+    "ot": 1795727207821,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -1657,17 +1657,17 @@
       ]
     },
     "cust_i_likli_kemik_stok_suyu": {
+      "name": "İlikli Kemik Stok Suyu",
+      "unit": "Litre",
       "category": "Sos & Yağ",
-      "supplierId": "sup_1791988183271",
+      "days": [
+        "sali"
+      ],
       "supplierIds": [
         "sup_1791988183271",
         "sup_carsi_ve_migros"
       ],
-      "unit": "Litre",
-      "name": "İlikli Kemik Stok Suyu",
-      "days": [
-        "sali"
-      ]
+      "supplierId": "sup_1791988183271"
     },
     "cust_aluminyum_folyo": {
       "category": "Sarf Malzemeleri",
@@ -5009,7 +5009,7 @@
     },
     "emp_selim": {
       "pazartesi": {
-        "isOff": false,
+        "isOff": true,
         "start": "15:30",
         "end": "22:30"
       },
@@ -5307,7 +5307,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1796043394477,
+  "shiftTimestamp": 1796150267791,
   "countLists": [
     {
       "id": "hergun",
