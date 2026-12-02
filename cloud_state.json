@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-02T16:46:09.094Z",
-  "timestamp": 1796229967015,
+  "exportedAt": "2026-12-02T16:46:14.534Z",
+  "timestamp": 1796229974169,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796220968288,
@@ -135,7 +135,7 @@
     "prod": 1795134723437,
     "cat": 1795134625648,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1796229967014,
+    "cnt_sali": 1796229974166,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -2310,8 +2310,8 @@
         "notes": ""
       },
       "sl_10": {
-        "qty": 2,
-        "notes": ""
+        "qty": 4,
+        "notes": "(metro"
       },
       "sl_24": {
         "qty": "2",
