@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-02T16:47:52.607Z",
-  "timestamp": 1796230067752,
+  "exportedAt": "2026-12-02T16:48:11.178Z",
+  "timestamp": 1796230090823,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796220968288,
@@ -135,7 +135,7 @@
     "prod": 1795134723437,
     "cat": 1795134625648,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1796230067751,
+    "cnt_sali": 1796230090822,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -2154,7 +2154,7 @@
     },
     "sali": {
       "sl_2": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "sl_1": {
@@ -2162,11 +2162,11 @@
         "notes": ""
       },
       "sl_3": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "sl_4": {
-        "qty": "1.5",
+        "qty": 1,
         "notes": "650 Gr 2 vakum + 1 paket"
       },
       "sl_5": {
@@ -2310,7 +2310,7 @@
         "notes": ""
       },
       "sl_10": {
-        "qty": 4,
+        "qty": "4",
         "notes": "(metro)"
       },
       "sl_24": {
