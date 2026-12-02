@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-02T16:45:36.000Z",
-  "timestamp": 1796229935640,
+  "exportedAt": "2026-12-02T16:46:02.093Z",
+  "timestamp": 1796229962041,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796220968288,
@@ -135,7 +135,7 @@
     "prod": 1795134723437,
     "cat": 1795134625648,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1796229935640,
+    "cnt_sali": 1796229962040,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -2226,7 +2226,7 @@
         "notes": ""
       },
       "sl_20": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "sl_21": {
@@ -2238,7 +2238,7 @@
         "notes": "6 metro 4 Tellioğlu"
       },
       "sl_23": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "sl_25": {
@@ -2250,7 +2250,7 @@
         "notes": ""
       },
       "sl_27": {
-        "qty": 0.25,
+        "qty": "0.25",
         "notes": ""
       },
       "sl_28": {
@@ -2278,7 +2278,7 @@
         "notes": ""
       },
       "cust_i_likli_kemik_stok_suyu": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "sl_29": {
@@ -2310,11 +2310,11 @@
         "notes": ""
       },
       "sl_10": {
-        "qty": "0",
+        "qty": 0.5,
         "notes": ""
       },
       "sl_24": {
-        "qty": 2,
+        "qty": "2",
         "notes": ""
       },
       "cust_donuk_ispanak": {
