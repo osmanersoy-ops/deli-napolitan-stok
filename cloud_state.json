@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-02T16:42:45.100Z",
-  "timestamp": 1796229762674,
+  "exportedAt": "2026-12-02T16:42:53.111Z",
+  "timestamp": 1796229772754,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796220968288,
@@ -135,7 +135,7 @@
     "prod": 1795134723437,
     "cat": 1795134625648,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1796229762673,
+    "cnt_sali": 1796229772753,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -2290,7 +2290,7 @@
         "notes": "1 paket"
       },
       "cust_donmus_yaban_mersini": {
-        "qty": "2",
+        "qty": 0,
         "notes": ""
       },
       "cust_jumbo_karides": {
@@ -2298,11 +2298,11 @@
         "notes": ""
       },
       "cust_tarhun": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "cust_taze_kekik": {
-        "qty": 2,
+        "qty": "2",
         "notes": "Frenkler birer adet"
       },
       "cust_beyaz_sarap_pirinc_sirkesi": {
