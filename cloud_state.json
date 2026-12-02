@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-02T16:57:09.342Z",
-  "timestamp": 1796230629325,
+  "exportedAt": "2026-12-02T16:57:15.187Z",
+  "timestamp": 1796230634581,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796220968288,
@@ -2270,7 +2270,7 @@
         "notes": ""
       },
       "sl_34": {
-        "qty": 12,
+        "qty": "12",
         "notes": ""
       },
       "cust_beyaz_sarimsak_puresi": {
@@ -3134,7 +3134,7 @@
         "notes": ""
       },
       "sl_34": {
-        "qty": 12,
+        "qty": "12",
         "notes": ""
       },
       "cust_beyaz_sarimsak_puresi": {
@@ -4006,7 +4006,7 @@
       "updatedAt": 1796230629325
     },
     "sl_34": {
-      "qty": 12,
+      "qty": "12",
       "dayId": "sali",
       "updatedAt": 1796230629325
     },
