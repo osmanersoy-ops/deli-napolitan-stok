@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-03T21:08:53.576Z",
-  "timestamp": 1796332126601,
+  "exportedAt": "2026-12-03T21:09:03.801Z",
+  "timestamp": 1796332140582,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796292676383,
@@ -218,7 +218,7 @@
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
     "prod_cust_donuk_ispanak": 1795134625648,
-    "ot": 1795727207821,
+    "ot": 1796332140581,
     "rdoc_acilis": 1796332025928,
     "rdoc_kapanis": 1795438335859,
     "cnt_pazartesi_sarf": 1796132037271,
@@ -5420,28 +5420,6 @@
       "updatedAt": 1795727207821
     },
     {
-      "id": "ot_1795449200495_mw9q",
-      "employeeName": "Baha Şahin",
-      "day": 28,
-      "month": "Kasım",
-      "hours": 5,
-      "minutes": 0,
-      "isRead": false,
-      "createdAt": 1795449200495,
-      "updatedAt": 1795459092173
-    },
-    {
-      "id": "ot_1795449067872_n5ii",
-      "employeeName": "Baha Şahin",
-      "day": 21,
-      "month": "Ekim",
-      "hours": 10,
-      "minutes": 0,
-      "isRead": false,
-      "createdAt": 1795449067872,
-      "updatedAt": 1795449067872
-    },
-    {
       "id": "ot_1795444882394_baud",
       "employeeName": "Alican Turgut",
       "day": 23,
@@ -5456,7 +5434,9 @@
   "deletedOvertimeRecordIds": [
     "ot_1795434372862_ajtv",
     "ot_1795434406512_1c63",
-    "ot_1795434591262_r9c4"
+    "ot_1795434591262_r9c4",
+    "ot_1795449200495_mw9q",
+    "ot_1795449067872_n5ii"
   ],
   "routineDocs": {
     "acilis": {
