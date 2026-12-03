@@ -1,11 +1,11 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-03T10:07:02.494Z",
-  "timestamp": 1796292422133,
+  "exportedAt": "2026-12-03T10:07:43.961Z",
+  "timestamp": 1796292463606,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
-    "cnt_hergun": 1796292422132,
+    "cnt_hergun": 1796292463605,
     "cnt_pazar": 1795950010573,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
@@ -1930,15 +1930,15 @@
         "notes": "2 kg donuk var"
       },
       "hg_13": {
-        "qty": "0",
+        "qty": 1,
         "notes": ""
       },
       "hg_14": {
-        "qty": 0.25,
+        "qty": "0.25",
         "notes": ""
       },
       "hg_15": {
-        "qty": 8,
+        "qty": "8",
         "notes": ""
       },
       "hg_18": {
@@ -1954,7 +1954,7 @@
         "notes": ""
       },
       "cust_kabak": {
-        "qty": 2,
+        "qty": "2",
         "notes": ""
       },
       "cust_sili_biber": {
