@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-03T21:04:53.556Z",
-  "timestamp": 1796331886585,
+  "exportedAt": "2026-12-03T21:05:00.054Z",
+  "timestamp": 1796331898008,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796292676383,
@@ -219,7 +219,7 @@
     "prod_hg_30": 1795134424639,
     "prod_cust_donuk_ispanak": 1795134625648,
     "ot": 1795727207821,
-    "rdoc_acilis": 1795436248911,
+    "rdoc_acilis": 1796331898008,
     "rdoc_kapanis": 1795438335859,
     "cnt_pazartesi_sarf": 1796132037271,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
@@ -5460,8 +5460,8 @@
   ],
   "routineDocs": {
     "acilis": {
-      "html": "deneme",
-      "updatedAt": 1795436248911
+      "html": "<ol><li>Bulaşık makinesi deterjan ve parlatıcı sıvıları eklenerek başlatılır.</li><li>Çeri domatesler belirlenen sıcaklık ve sürede fırınlanır ve gastronomlara alınır.</li><li>Çorba ocağa ısınmak üzere konulur ve çorba bainmariesi hazırlanır ve ısıtılan çorba kazana eklenir.</li><li>Servis personelini bardakları yıkaması için bulaşık makine sepeti verilir ve yıkatılarak geri verilir.</li><li>Listede yazan şekilde kırmızı soğan, tıraş sarımsak, frenk soğan, frenk maydonoz, doğranmış limon ve lime hazırlanır.</li><li>Ayıklanmış fesleğen boxından sağlıklı fesleğenler suya alınarak servise hazırlanır ve box tekrar servise hazır fesleğenler ayıklanarak doldurularak dolaba alınır.</li><li>Pizza tezgahından rende peynirler ve soslar rafa alınır, gastronoma domates sos doldurulur ve tüm şarküteri kontrol edilerek tazelenir.</li><li>Soğuk tezgahındaki gastronomların kapakları açılır ve servise hazır hale getirilir</li><li>Tüm yağdanlıklar, fişekler ve vinegretler tam doldurulur.</li><li>İkramlık ekmek en az iki beze olarak servise hazırlanır.</li><li>Servis tezgahının temizliği, MIS ürünlerinin yerlerinde olduğu ve tüm servis tabaklarının temizliği kontrol edilir gerekirse ayrılır veya temizlenir.</li><li>Servis edilemeyen ürün var ise servis personeline bilgi verilir ardından servis açılır.</li><li><div class=\"routine-callout routine-callout-yellow\">📌 Açılış personeli şef veya yardımcı ise; stok kontrolü ve personel yemeği planladıktan sonra alışveriş listesini en geç 12.30a kadar hazırlamalıdır.</div></li><li><div class=\"routine-callout routine-callout-red\">🚨Mutfak kaynaklı 11.30'da servis açılamaz ise mutfak personeli sebebine dair bilgilendirme yapmakla yükümlüdür.</div></li></ol>",
+      "updatedAt": 1796331898008
     },
     "kapanis": {
       "html": "deneme",
