@@ -1,11 +1,11 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-03T10:08:05.548Z",
-  "timestamp": 1796292485187,
+  "exportedAt": "2026-12-03T10:08:07.818Z",
+  "timestamp": 1796292487464,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
-    "cnt_hergun": 1796292485186,
+    "cnt_hergun": 1796292487462,
     "cnt_pazar": 1795950010573,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
@@ -1927,7 +1927,7 @@
       },
       "hg_11": {
         "qty": "1",
-        "notes": "2g donuk var"
+        "notes": "15g donuk var"
       },
       "hg_13": {
         "qty": "1",
