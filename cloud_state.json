@@ -1,9 +1,9 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-03T10:17:44.990Z",
-  "timestamp": 1796293064969,
-  "deviceId": "dev_hfy98gs_mvtnpxbq",
+  "exportedAt": "2026-12-03T10:37:22.231Z",
+  "timestamp": 1796294241628,
+  "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796292676383,
     "cnt_pazar": 1795950010573,
@@ -134,8 +134,10 @@
     "prod_hg_31": 1792969299230,
     "prod": 1795134723437,
     "cat": 1795134625648,
+    "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796230629325,
+    "cnt_metro": 1794144391783,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -178,7 +180,6 @@
     "shf_emp_begum_cuma": 1793904518689,
     "shf_emp_begum_cumartesi": 1794179537864,
     "shf_emp_begum_pazar": 1793904518689,
-    "shf": 1796150274205,
     "shf_emp_alican_pazartesi": 1795422047783,
     "shf_emp_alican_sali": 1795422051455,
     "shf_emp_alican_carsamba": 1795602639156,
@@ -193,15 +194,14 @@
     "shf_emp_ali_cuma": 1795604092131,
     "shf_emp_ali_cumartesi": 1795604115076,
     "shf_emp_ali_pazar": 1795604135596,
-    "shf_emp_ozge_pazartesi": 1795603203028,
-    "shf_emp_ozge_sali": 1795603249396,
-    "shf_emp_ozge_carsamba": 1795603218787,
-    "shf_emp_ozge_persembe": 1795603225723,
-    "shf_emp_ozge_cuma": 1795603230971,
-    "shf_emp_ozge_cumartesi": 1795603234920,
-    "shf_emp_ozge_pazar": 1795603237529,
-    "cnt_metro": 1794144391783,
-    "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
+    "shf_emp_ozge_pazartesi": 1793877135627,
+    "shf_emp_ozge_sali": 1793877135627,
+    "shf_emp_ozge_carsamba": 1793877135627,
+    "shf_emp_ozge_persembe": 1793877135627,
+    "shf_emp_ozge_cuma": 1793877135627,
+    "shf_emp_ozge_cumartesi": 1793877135627,
+    "shf_emp_ozge_pazar": 1793877135627,
+    "shf": 1796150274205,
     "prod_cust_patates": 1794358779227,
     "prod_hg_26": 1794358192908,
     "prod_hg_21": 1794358724406,
@@ -218,10 +218,10 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
+    "cnt_pazartesi_sarf": 1796132037271,
     "ot": 1795727207821,
     "rdoc_acilis": 1795436248911,
     "rdoc_kapanis": 1795438335859,
-    "cnt_pazartesi_sarf": 1796132037271,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -2531,10 +2531,6 @@
       },
       "cust_cubuk_vanilya": {
         "qty": "1",
-        "notes": ""
-      },
-      "sl_35": {
-        "qty": "0",
         "notes": ""
       },
       "cust_taze_kekik": {
@@ -5199,36 +5195,36 @@
     "emp_ozge": {
       "pazartesi": {
         "isOff": false,
-        "start": "10:30",
-        "end": "20:30"
+        "start": "11:00",
+        "end": "21:00"
       },
       "sali": {
         "isOff": false,
-        "start": "10:30",
-        "end": "20:30"
+        "start": "11:00",
+        "end": "21:00"
       },
       "carsamba": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       },
       "persembe": {
         "isOff": false,
-        "start": "10:30",
-        "end": "20:30"
+        "start": "11:00",
+        "end": "21:00"
       },
       "cuma": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       },
       "cumartesi": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       },
       "pazar": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       }
