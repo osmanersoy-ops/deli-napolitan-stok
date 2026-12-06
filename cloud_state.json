@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-06T09:10:24.329Z",
-  "timestamp": 1796548216944,
+  "exportedAt": "2026-12-06T09:10:26.283Z",
+  "timestamp": 1796548225268,
   "deviceId": "dev_xkmdxfa_mwrysg4x",
   "moduleTimestamps": {
     "cnt_hergun": 1796292676383,
@@ -217,7 +217,7 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "shf": 1796548216935,
+    "shf": 1796548225268,
     "cnt_pazartesi_sarf": 1796132037271,
     "ot": 1796332140581,
     "rdoc_acilis": 1796332025928,
@@ -5270,7 +5270,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1796548216935,
+  "shiftTimestamp": 1796548225268,
   "countLists": [
     {
       "id": "hergun",
