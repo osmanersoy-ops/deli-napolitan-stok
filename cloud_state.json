@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-06T23:06:44.309Z",
-  "timestamp": 1796598403703,
+  "exportedAt": "2026-12-06T23:06:51.116Z",
+  "timestamp": 1796598410961,
   "deviceId": "dev_9s3twk8_mvmwns8g",
   "moduleTimestamps": {
     "cnt_hergun": 1796575574802,
@@ -209,7 +209,7 @@
     "crec": 1795347901368,
     "cnt_persembe": 1796293064969,
     "cl": 1795134724754,
-    "mnt": 1796492793422,
+    "mnt": 1796598410960,
     "prod_cust_eldiven": 1795134187189,
     "prod_cust_donuk_ispanak": 1795134625648,
     "prod_hg_27": 1795134387306,
@@ -5374,20 +5374,20 @@
       "type": "tamir",
       "urgency": "acil",
       "desc": "buyuk tartinin paslanmazinin ayagi",
-      "status": "yeni",
+      "status": "alindi",
       "dateText": "5 Aralık 2026 Cumartesi, 20:46",
       "createdAt": 1796492793422,
-      "updatedAt": 1796492793422
+      "updatedAt": 1796598405778
     },
     {
       "id": "mnt_1796492766299_lztq",
       "type": "malzeme",
       "urgency": "kisa_zamanda",
       "desc": "kurek askisini yenileyelim",
-      "status": "yeni",
+      "status": "alindi",
       "dateText": "5 Aralık 2026 Cumartesi, 20:46",
       "createdAt": 1796492766299,
-      "updatedAt": 1796492766299
+      "updatedAt": 1796598410960
     },
     {
       "id": "mnt_1795615204990_evlx",
