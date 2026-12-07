@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-07T13:50:43.210Z",
-  "timestamp": 1796651443058,
+  "exportedAt": "2026-12-07T13:51:01.999Z",
+  "timestamp": 1796651461996,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1796575574802,
@@ -61,7 +61,7 @@
     "prod_hg_8": 1792970300896,
     "prod_hg_9": 1794358739689,
     "prod_hg_10": 1792970300896,
-    "prod_hg_11": 1792970300896,
+    "prod_hg_11": 1796651461987,
     "prod_hg_13": 1792970300896,
     "prod_hg_14": 1792970300896,
     "prod_hg_15": 1796651408423,
@@ -132,7 +132,7 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796651443053,
+    "prod": 1796651461987,
     "cat": 1796651443053,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796230629325,
@@ -852,15 +852,6 @@
       ],
       "unit": "Demet",
       "name": "Nane"
-    },
-    "hg_11": {
-      "category": "Manav",
-      "supplierId": "sup_meyfresh",
-      "supplierIds": [
-        "sup_meyfresh"
-      ],
-      "unit": "Demet",
-      "name": "Ispanak"
     },
     "hg_13": {
       "category": "Manav",
@@ -1888,7 +1879,10 @@
     "hg_21",
     "yikanmis_feslegen",
     "cust_yikanmis_feslegen",
-    "hg_9"
+    "hg_9",
+    "hg_11",
+    "ispanak",
+    "cust_ispanak"
   ],
   "deletedCategories": [
     "baharatlar"
@@ -1939,10 +1933,6 @@
       "hg_10": {
         "qty": "2",
         "notes": ""
-      },
-      "hg_11": {
-        "qty": "1",
-        "notes": "1.5 g donuk var"
       },
       "hg_13": {
         "qty": "0.5",
@@ -3548,11 +3538,6 @@
     },
     "hg_10": {
       "qty": "2",
-      "dayId": "hergun",
-      "updatedAt": 1796575574802
-    },
-    "hg_11": {
-      "qty": "1",
       "dayId": "hergun",
       "updatedAt": 1796575574802
     },
