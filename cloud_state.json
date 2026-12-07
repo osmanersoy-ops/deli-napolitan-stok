@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-07T13:48:21.514Z",
-  "timestamp": 1796651301452,
+  "exportedAt": "2026-12-07T13:50:08.586Z",
+  "timestamp": 1796651408434,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1796575574802,
@@ -64,7 +64,7 @@
     "prod_hg_11": 1792970300896,
     "prod_hg_13": 1792970300896,
     "prod_hg_14": 1792970300896,
-    "prod_hg_15": 1792970300896,
+    "prod_hg_15": 1796651408423,
     "prod_hg_16": 1792970300896,
     "prod_hg_17": 1792970300896,
     "prod_sl_1": 1795134544003,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1795134723437,
-    "cat": 1795134625648,
+    "prod": 1796651408423,
+    "cat": 1796651408423,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796230629325,
     "shf_emp_baha_pazartesi": 1793820260701,
@@ -881,13 +881,16 @@
       "name": "Havuç"
     },
     "hg_15": {
+      "name": "Limon",
+      "unit": "KG",
       "category": "Manav",
-      "supplierId": "sup_meyfresh",
+      "days": [
+        "hergun"
+      ],
       "supplierIds": [
         "sup_meyfresh"
       ],
-      "unit": "Adet",
-      "name": "Limon"
+      "supplierId": "sup_meyfresh"
     },
     "hg_16": {
       "category": "Manav",
