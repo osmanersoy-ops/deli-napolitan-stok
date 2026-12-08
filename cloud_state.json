@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-08T09:49:45.315Z",
-  "timestamp": 1796723384961,
+  "exportedAt": "2026-12-08T09:49:49.573Z",
+  "timestamp": 1796723388968,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796723384961,
@@ -1979,7 +1979,7 @@
         "notes": "Begümun ellerine sağlık (çorbalık ayrıldı"
       },
       "hg_19": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_22": {
@@ -2031,7 +2031,7 @@
         "notes": ""
       },
       "cust_patates": {
-        "qty": 8,
+        "qty": "8",
         "notes": ""
       }
     },
