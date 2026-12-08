@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-08T09:56:05.922Z",
-  "timestamp": 1796723765827,
+  "exportedAt": "2026-12-08T09:56:13.253Z",
+  "timestamp": 1796723772648,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796723458644,
@@ -2569,11 +2569,11 @@
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_parlatici": {
-        "qty": 18,
+        "qty": "18",
         "notes": "19 litre makina durulama sivisi"
       },
       "cust_kagit_havlu_i_cten_cekmeli": {
-        "qty": 8,
+        "qty": "8",
         "notes": ""
       },
       "cust_eldiven": {
