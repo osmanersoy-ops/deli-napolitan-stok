@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-08T09:51:37.874Z",
-  "timestamp": 1796723497518,
+  "exportedAt": "2026-12-08T09:51:43.793Z",
+  "timestamp": 1796723503187,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1796723458644,
@@ -2553,11 +2553,11 @@
         "notes": ""
       },
       "cust_aluminyum_folyo": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "cust_firin_kagidi": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "cust_bulasik_makinesi_konsantre_deterjan": {
