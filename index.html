@@ -15219,7 +15219,7 @@
       }
     }
 
-    async function fetchFromSingleRelay(relayBase, timeoutMs = 5500, maxMessages = 6) {
+    async function fetchFromSingleRelay(relayBase, timeoutMs = 3000, maxMessages = 2) {
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
       try {
@@ -15230,46 +15230,52 @@
 
         const text = await res.text();
         const lines = text.trim().split('\n').filter(Boolean);
-        const validPayloads = [];
-        for (let i = lines.length - 1; i >= 0 && validPayloads.length < maxMessages; i--) {
+        const candidates = [];
+        for (let i = lines.length - 1; i >= 0 && candidates.length < maxMessages; i--) {
           try {
             const parsedLine = JSON.parse(lines[i]);
-            if (parsedLine.event === 'message') {
-              if (parsedLine.attachment && parsedLine.attachment.url) {
-                const cacheKey = parsedLine.id || parsedLine.attachment.url;
-                if (relayAttachmentCache.has(cacheKey)) {
-                  validPayloads.push(relayAttachmentCache.get(cacheKey));
-                  continue;
-                }
-                try {
-                  const attCtrl = new AbortController();
-                  const attTimer = setTimeout(() => attCtrl.abort(), 4500);
-                  const attachRes = await fetch(parsedLine.attachment.url, { signal: attCtrl.signal });
-                  clearTimeout(attTimer);
-                  if (attachRes.ok) {
-                    const parsedAttach = await attachRes.json();
-                    if (isValidRemotePayload(parsedAttach)) {
-                      if (relayAttachmentCache.size > 80) {
-                        const firstKey = relayAttachmentCache.keys().next().value;
-                        relayAttachmentCache.delete(firstKey);
-                      }
-                      relayAttachmentCache.set(cacheKey, parsedAttach);
-                      validPayloads.push(parsedAttach);
-                    }
-                  }
-                } catch (attErr) {}
-              } else if (parsedLine.message) {
-                try {
-                  const parsedMsg = JSON.parse(parsedLine.message);
-                  if (isValidRemotePayload(parsedMsg)) {
-                    validPayloads.push(parsedMsg);
-                  }
-                } catch (e) {}
-              }
+            if (parsedLine.event === 'message' && ((parsedLine.attachment && parsedLine.attachment.url) || parsedLine.message)) {
+              candidates.push(parsedLine);
             }
           } catch (e) {}
         }
-        return validPayloads.reverse();
+
+        const resolvedList = await Promise.all(candidates.map(async (parsedLine) => {
+          if (parsedLine.attachment && parsedLine.attachment.url) {
+            const cacheKey = parsedLine.id || parsedLine.attachment.url;
+            if (relayAttachmentCache.has(cacheKey)) {
+              return relayAttachmentCache.get(cacheKey);
+            }
+            try {
+              const attCtrl = new AbortController();
+              const attTimer = setTimeout(() => attCtrl.abort(), 2500);
+              const attachRes = await fetch(parsedLine.attachment.url, { signal: attCtrl.signal });
+              clearTimeout(attTimer);
+              if (attachRes.ok) {
+                const parsedAttach = await attachRes.json();
+                if (isValidRemotePayload(parsedAttach)) {
+                  if (relayAttachmentCache.size > 80) {
+                    const firstKey = relayAttachmentCache.keys().next().value;
+                    relayAttachmentCache.delete(firstKey);
+                  }
+                  relayAttachmentCache.set(cacheKey, parsedAttach);
+                  return parsedAttach;
+                }
+              }
+            } catch (attErr) {}
+            return null;
+          } else if (parsedLine.message) {
+            try {
+              const parsedMsg = JSON.parse(parsedLine.message);
+              if (isValidRemotePayload(parsedMsg)) {
+                return parsedMsg;
+              }
+            } catch (e) {}
+          }
+          return null;
+        }));
+
+        return resolvedList.filter(Boolean).reverse();
       } catch (err) {
         clearTimeout(timeoutId);
         return [];
@@ -15332,9 +15338,29 @@
           }
         } else {
           const shouldCheckGithub = options.isInitial || options.force || !hasCompletedInitialCloudFetch || (Date.now() - lastGithubFetchTime > 30000);
-          const relayPromises = CLOUD_SYNC_RELAYS.map(base => fetchFromSingleRelay(base, 5500, 6));
-          const allPromises = shouldCheckGithub ? [...relayPromises, fetchFromGithubCloud(6500)] : relayPromises;
-          const results = await Promise.allSettled(allPromises);
+          const relayPromises = CLOUD_SYNC_RELAYS.map(base => fetchFromSingleRelay(base, 3000, 2));
+          const allPromises = shouldCheckGithub ? [...relayPromises, fetchFromGithubCloud(4500)] : relayPromises;
+
+          // İlk hızlı yanıt gelir gelmez (yavaş relay timeout'unu beklemeden) UI'ı anında güncelle
+          let progressiveApplied = false;
+          const wrappedPromises = allPromises.map(p =>
+            Promise.resolve(p).then(val => {
+              const snaps = Array.isArray(val) ? val : (val ? [val] : []);
+              const validSnaps = snaps.filter(s => isValidRemotePayload(s)).map(s => unminifyState(s));
+              if (validSnaps.length > 0) {
+                const beforeProgHash = computeStateHash(exportAllAppState());
+                validSnaps.sort((a, b) => getEffectiveStateTimestamp(a) - getEffectiveStateTimestamp(b));
+                validSnaps.forEach(s => importAllAppState(s, false, true, true));
+                if (computeStateHash(exportAllAppState()) !== beforeProgHash) {
+                  progressiveApplied = true;
+                  refreshAllVisibleViewsAfterSync(false, true);
+                }
+              }
+              return val;
+            })
+          );
+
+          const results = await Promise.allSettled(wrappedPromises);
 
           results.forEach((r, idx) => {
             if (idx < relayPromises.length) {
@@ -15354,7 +15380,7 @@
 
           // If ntfy relays were empty (e.g. 3-hour attachment expired) and we didn't check GitHub yet, check GitHub now!
           if (remoteSnapshots.length === 0 && !shouldCheckGithub) {
-            const ghFallback = await fetchFromGithubCloud(6500);
+            const ghFallback = await fetchFromGithubCloud(4500);
             if (ghFallback && isValidRemotePayload(ghFallback)) {
               remoteSnapshots.push(ghFallback);
             }
