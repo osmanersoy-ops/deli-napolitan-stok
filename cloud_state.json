@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-09T12:38:15.846Z",
-  "timestamp": 1796819895490,
+  "exportedAt": "2026-12-09T12:38:24.420Z",
+  "timestamp": 1796819904405,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -135,7 +135,7 @@
     "prod": 1796651461987,
     "cat": 1796651443053,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1796819895489,
+    "cnt_sali": 1796819904405,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -2203,7 +2203,7 @@
         "notes": ""
       },
       "sl_13": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "sl_14": {
@@ -2240,7 +2240,7 @@
       },
       "sl_22": {
         "qty": "8",
-        "notes": "4 metro 4 Tellioğlu "
+        "notes": "4 metro 4 Tellioğlu"
       },
       "sl_23": {
         "qty": "3",
@@ -3019,27 +3019,27 @@
     },
     "sali": {
       "sl_2": {
-        "qty": "1",
+        "qty": "3.5",
         "notes": ""
       },
       "sl_1": {
-        "qty": "12",
+        "qty": "10",
         "notes": ""
       },
       "sl_3": {
-        "qty": "1.5",
+        "qty": "1",
         "notes": ""
       },
       "sl_4": {
-        "qty": "1",
-        "notes": "650 Gr 2 vakum + 1 paket"
+        "qty": "5",
+        "notes": "1kg"
       },
       "sl_5": {
         "qty": "0",
-        "notes": "Doğranmış bir kutu"
+        "notes": ""
       },
       "sl_6": {
-        "qty": "1.5",
+        "qty": "1",
         "notes": "İki paket"
       },
       "sl_7": {
@@ -3067,7 +3067,7 @@
         "notes": ""
       },
       "sl_14": {
-        "qty": "0",
+        "qty": "3.5",
         "notes": ""
       },
       "sl_15": {
@@ -3075,7 +3075,7 @@
         "notes": ""
       },
       "sl_16": {
-        "qty": "0",
+        "qty": "1",
         "notes": ""
       },
       "sl_18": {
@@ -3099,8 +3099,8 @@
         "notes": ""
       },
       "sl_22": {
-        "qty": "6",
-        "notes": "6 metro 4 Tellioğlu"
+        "qty": "8",
+        "notes": "4 metro 4 Tellioğlu"
       },
       "sl_23": {
         "qty": "3",
@@ -3115,16 +3115,16 @@
         "notes": ""
       },
       "sl_27": {
-        "qty": "0.25",
+        "qty": "0.5",
         "notes": ""
       },
       "sl_28": {
-        "qty": "2",
+        "qty": "3",
         "notes": ""
       },
       "sl_31": {
-        "qty": "0",
-        "notes": "Hepsinden bir tane"
+        "qty": "4",
+        "notes": "Hepsinden bir tam şişe"
       },
       "sl_32": {
         "qty": "1",
@@ -3143,11 +3143,11 @@
         "notes": ""
       },
       "cust_i_likli_kemik_stok_suyu": {
-        "qty": "1",
+        "qty": "0",
         "notes": ""
       },
       "sl_29": {
-        "qty": "6",
+        "qty": "3",
         "notes": ""
       },
       "sl_30": {
@@ -3155,11 +3155,11 @@
         "notes": "1 paket"
       },
       "cust_donmus_yaban_mersini": {
-        "qty": "0",
+        "qty": "2",
         "notes": ""
       },
       "cust_jumbo_karides": {
-        "qty": "2.5",
+        "qty": "3",
         "notes": ""
       },
       "cust_tarhun": {
@@ -3167,19 +3167,19 @@
         "notes": ""
       },
       "cust_taze_kekik": {
-        "qty": "2",
-        "notes": "Frenkler birer adet"
+        "qty": "3",
+        "notes": "Frenk soğanı 2 paket Frenk maydanoz az"
       },
       "cust_beyaz_sarap_pirinc_sirkesi": {
         "qty": "0.5",
         "notes": ""
       },
       "sl_10": {
-        "qty": "4",
+        "qty": "24",
         "notes": "(metro)"
       },
       "sl_24": {
-        "qty": "2",
+        "qty": "3",
         "notes": ""
       },
       "cust_donuk_ispanak": {
@@ -3491,7 +3491,7 @@
     "hergun": 1796818683759,
     "pazar": 1796575888178,
     "metro": 1794144391783,
-    "sali": 1796230629325,
+    "sali": 1796819904405,
     "persembe": 1796293064969,
     "pazartesi_sarf": 1796723896475
   },
@@ -3677,9 +3677,9 @@
       "updatedAt": 1796818683759
     },
     "sl_2": {
-      "qty": "1",
+      "qty": "3.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "pr_1": {
       "qty": "0.5",
@@ -3802,149 +3802,149 @@
       "updatedAt": 1796723896475
     },
     "sl_1": {
-      "qty": "6",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
+      "qty": "10",
+      "dayId": "sali",
+      "updatedAt": 1796819904405
     },
     "sl_3": {
-      "qty": "1.5",
-      "dayId": "sali",
-      "updatedAt": 1796230629325
-    },
-    "sl_4": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
+    },
+    "sl_4": {
+      "qty": "5",
+      "dayId": "sali",
+      "updatedAt": 1796819904405
     },
     "sl_5": {
       "qty": "0",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_6": {
-      "qty": "1.5",
+      "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_9": {
       "qty": "1.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_11": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_12": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_8": {
-      "qty": "1",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
+      "qty": "12",
+      "dayId": "sali",
+      "updatedAt": 1796819904405
     },
     "sl_10": {
-      "qty": "4",
+      "qty": "24",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_13": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_14": {
-      "qty": "0",
+      "qty": "3.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_16": {
-      "qty": "0",
+      "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_17": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_19": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_20": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_21": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_18": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_24": {
-      "qty": "2",
+      "qty": "3",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_23": {
       "qty": "3",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_25": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_26": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_27": {
-      "qty": "0.25",
+      "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_28": {
-      "qty": "2",
+      "qty": "3",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_32": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_33": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_31": {
-      "qty": "0",
+      "qty": "4",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "cust_beyaz_sarimsak_puresi": {
       "qty": "0.25",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "cust_donmus_yaban_mersini": {
-      "qty": "0",
+      "qty": "2",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "cust_kedi_dili": {
       "qty": "0",
@@ -3959,57 +3959,57 @@
     "cust_beyaz_sarap_pirinc_sirkesi": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "cust_jumbo_karides": {
-      "qty": "2.5",
+      "qty": "3",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_30": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_29": {
       "qty": "3",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
+      "dayId": "sali",
+      "updatedAt": 1796819904405
     },
     "cust_taze_kekik": {
-      "qty": "2",
+      "qty": "3",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "cust_tarhun": {
       "qty": "1",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_7": {
       "qty": "5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_15": {
       "qty": "0.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_22": {
-      "qty": "6",
+      "qty": "8",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_34": {
-      "qty": "5",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
+      "qty": "12",
+      "dayId": "sali",
+      "updatedAt": 1796819904405
     },
     "cust_i_likli_kemik_stok_suyu": {
-      "qty": "1",
+      "qty": "0",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "cust_patates": {
       "qty": "8",
@@ -4069,7 +4069,7 @@
     "cust_donuk_ispanak": {
       "qty": "1.5",
       "dayId": "sali",
-      "updatedAt": 1796230629325
+      "updatedAt": 1796819904405
     },
     "sl_35": {
       "qty": "0",
