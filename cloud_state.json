@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-09T12:31:36.849Z",
-  "timestamp": 1796819491266,
+  "exportedAt": "2026-12-09T12:32:41.568Z",
+  "timestamp": 1796819561214,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -135,7 +135,7 @@
     "prod": 1796651461987,
     "cat": 1796651443053,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1796819491265,
+    "cnt_sali": 1796819561213,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -2255,11 +2255,11 @@
         "notes": ""
       },
       "sl_27": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "sl_28": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "sl_31": {
@@ -2295,7 +2295,7 @@
         "notes": "1 paket"
       },
       "cust_donmus_yaban_mersini": {
-        "qty": "0",
+        "qty": 0.5,
         "notes": ""
       },
       "cust_jumbo_karides": {
@@ -2319,7 +2319,7 @@
         "notes": "(metro)"
       },
       "sl_24": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "cust_donuk_ispanak": {
