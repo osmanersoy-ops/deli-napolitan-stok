@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:39:38.172Z",
-  "timestamp": 1796902778021,
+  "exportedAt": "2026-12-10T11:40:06.858Z",
+  "timestamp": 1796902806706,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796902778009,
-    "cat": 1796902778009,
+    "prod": 1796902806693,
+    "cat": 1796902806693,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -288,7 +288,8 @@
     "prod_cust_yag_ficisi": 1796902701932,
     "prod_cust_1l_fisek": 1796902732185,
     "prod_cust_500_ml_fisek": 1796902764130,
-    "prod_cust_celik_yagdanlik": 1796902778009
+    "prod_cust_celik_yagdanlik": 1796902778009,
+    "prod_cust_corba_tenceresi": 1796902806693
   },
   "suppliers": [
     {
@@ -1401,6 +1402,17 @@
     {
       "id": "cust_celik_yagdanlik",
       "name": "Çelik Yağdanlık",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    {
+      "id": "cust_corba_tenceresi",
+      "name": "Çorba Tenceresi",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
