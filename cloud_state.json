@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:30:58.979Z",
-  "timestamp": 1796902258828,
+  "exportedAt": "2026-12-10T11:31:17.294Z",
+  "timestamp": 1796902277143,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796902258816,
-    "cat": 1796902258816,
+    "prod": 1796902277131,
+    "cat": 1796902277131,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -263,7 +263,8 @@
     "prod_cust_dondurma_kasigi": 1796902116002,
     "prod_cust_tatli_kasigi": 1796902131237,
     "prod_cust_pizza_ruleti": 1796902154034,
-    "prod_cust_1_9_50": 1796902258816
+    "prod_cust_1_9_50": 1796902258816,
+    "prod_cust_1_9_100": 1796902277131
   },
   "suppliers": [
     {
@@ -1101,6 +1102,17 @@
     {
       "id": "cust_1_9_50",
       "name": "1/9 50",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    {
+      "id": "cust_1_9_100",
+      "name": "1/9 100",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
