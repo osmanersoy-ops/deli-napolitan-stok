@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:48:14.736Z",
-  "timestamp": 1796903292429,
+  "exportedAt": "2026-12-10T11:48:32.474Z",
+  "timestamp": 1796903312309,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796903292419,
-    "cat": 1796903292419,
+    "prod": 1796903312304,
+    "cat": 1796903312304,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -295,7 +295,7 @@
     "prod_cust_1_1": 1796903156122,
     "prod_cust_plastik_1_9": 1796903170047,
     "prod_cust_plastik_1_6": 1796903182300,
-    "prod_cust_hamur_teknesi_p": 1796903292419
+    "prod_cust_hamur_teknesi_p": 1796903312304
   },
   "suppliers": [
     {
@@ -1484,16 +1484,16 @@
     },
     {
       "id": "cust_hamur_teknesi_p",
-      "name": "Hamur Teknesi (p)",
+      "name": "Hamur Teknesi (Pasa)",
       "unit": "Adet",
-      "category": "Manav",
+      "category": "Ekipmanlar",
       "days": [
+        "yillik_ekipman",
         "hergun",
         "sali",
         "persembe",
         "pazar",
-        "pazartesi_sarf",
-        "yillik_ekipman"
+        "pazartesi_sarf"
       ],
       "supplierIds": [],
       "supplierId": ""
@@ -2590,6 +2590,16 @@
     },
     "cust_celik_suc": {
       "name": "Çelik Süzgeç",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    "cust_hamur_teknesi_p": {
+      "name": "Hamur Teknesi (Pasa)",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
