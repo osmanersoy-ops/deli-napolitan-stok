@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T19:24:07.567Z",
-  "timestamp": 1796930646558,
+  "exportedAt": "2026-12-10T19:30:00.554Z",
+  "timestamp": 1796931000403,
   "deviceId": "dev_5yxsqly_mvle6qpu",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
@@ -209,7 +209,7 @@
     "crec": 1795347901368,
     "cnt_persembe": 1796906603000,
     "cl": 1796901082579,
-    "mnt": 1796742136593,
+    "mnt": 1796931000402,
     "prod_cust_eldiven": 1795134187189,
     "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_27": 1795134387306,
@@ -6232,10 +6232,10 @@
       "type": "tamir",
       "urgency": "acil",
       "desc": "C2O havalandirmasindan cok soguk geliyo :(",
-      "status": "yeni",
+      "status": "alindi",
       "dateText": "8 Aralık 2026 Salı, 18:02",
       "createdAt": 1796742136592,
-      "updatedAt": 1796742136592
+      "updatedAt": 1796931000402
     },
     {
       "id": "mnt_1796492793422_p2av",
