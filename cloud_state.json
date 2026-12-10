@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:07:37.268Z",
-  "timestamp": 1796900854437,
+  "exportedAt": "2026-12-10T11:08:26.915Z",
+  "timestamp": 1796900906763,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -133,7 +133,7 @@
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
     "prod": 1796900854433,
-    "cat": 1796900854433,
+    "cat": 1796900906750,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -1934,7 +1934,8 @@
     "Baharatlar ve Taze Otlar",
     "-18 Stoğu",
     "Sarf Malzemeleri",
-    "Peynir Grubu"
+    "Peynir Grubu",
+    "Ekipmanlar"
   ],
   "categoryRenames": {
     "Baharatlar": "Baharatlar ve Taze Otlar"
