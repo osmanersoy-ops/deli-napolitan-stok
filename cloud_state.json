@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:10:49.423Z",
-  "timestamp": 1796901048890,
+  "exportedAt": "2026-12-10T11:11:22.732Z",
+  "timestamp": 1796901082579,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -207,7 +207,7 @@
     "prod_cust_patates": 1794358779227,
     "crec": 1795347901368,
     "rtag": 1795347901369,
-    "cl": 1795134724754,
+    "cl": 1796901082579,
     "mnt": 1796742136593,
     "cnt_persembe": 1796293064969,
     "prod_cust_eldiven": 1795134187189,
@@ -5416,6 +5416,18 @@
       "order": 5,
       "isBuiltin": false,
       "dayKey": "pazartesi"
+    },
+    {
+      "id": "yillik_ekipman",
+      "title": "Yıllık Ekipman Sayımı",
+      "dayKey": "cuma",
+      "dayKeyExplicit": true,
+      "badge": "CUMA",
+      "badgeClass": "badge-day-cuma",
+      "subtitle": "Stok Sayım Listesi",
+      "desc": "Yıllık Ekipman Sayımı kapsamında stok takibi yapılan ürünler.",
+      "order": 6,
+      "isBuiltin": false
     }
   ],
   "deletedCountListIds": [
