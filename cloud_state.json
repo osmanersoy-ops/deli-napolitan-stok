@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:35:31.903Z",
-  "timestamp": 1796902531751,
+  "exportedAt": "2026-12-10T11:35:55.387Z",
+  "timestamp": 1796902555235,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796902531740,
-    "cat": 1796902531740,
+    "prod": 1796902555220,
+    "cat": 1796902555220,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -277,7 +277,8 @@
     "prod_cust_karistirma_kasigi": 1796902467638,
     "prod_cust_kevgir": 1796902476954,
     "prod_cust_celik_suc": 1796902510728,
-    "prod_cust_semolina_suzgeci": 1796902531740
+    "prod_cust_semolina_suzgeci": 1796902531740,
+    "prod_cust_mayonez_tenceresi_buyuk": 1796902555220
   },
   "suppliers": [
     {
@@ -1269,6 +1270,17 @@
     {
       "id": "cust_semolina_suzgeci",
       "name": "Semolina Süzgeçi",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    {
+      "id": "cust_mayonez_tenceresi_buyuk",
+      "name": "Mayonez Tenceresi (Büyük)",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
