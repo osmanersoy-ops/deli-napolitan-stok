@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:34:50.160Z",
-  "timestamp": 1796902488167,
+  "exportedAt": "2026-12-10T11:35:10.885Z",
+  "timestamp": 1796902510733,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796902488155,
-    "cat": 1796902488155,
+    "prod": 1796902510728,
+    "cat": 1796902510728,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -276,7 +276,7 @@
     "prod_cust_kepce": 1796902448793,
     "prod_cust_karistirma_kasigi": 1796902467638,
     "prod_cust_kevgir": 1796902476954,
-    "prod_cust_celik_suc": 1796902488155
+    "prod_cust_celik_suc": 1796902510728
   },
   "suppliers": [
     {
@@ -1256,9 +1256,9 @@
     },
     {
       "id": "cust_celik_suc",
-      "name": "Çelik Süc",
+      "name": "Çelik Süzgeç",
       "unit": "Adet",
-      "category": "Manav",
+      "category": "Ekipmanlar",
       "days": [
         "yillik_ekipman"
       ],
@@ -2354,6 +2354,16 @@
         "sup_meyfresh"
       ],
       "supplierId": "sup_1791988183271"
+    },
+    "cust_celik_suc": {
+      "name": "Çelik Süzgeç",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
     }
   },
   "deletedProductIds": [
