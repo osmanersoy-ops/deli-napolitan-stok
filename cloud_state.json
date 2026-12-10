@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T19:30:00.554Z",
-  "timestamp": 1796931000403,
+  "exportedAt": "2026-12-10T19:30:04.484Z",
+  "timestamp": 1796931004332,
   "deviceId": "dev_5yxsqly_mvle6qpu",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
@@ -209,7 +209,7 @@
     "crec": 1795347901368,
     "cnt_persembe": 1796906603000,
     "cl": 1796901082579,
-    "mnt": 1796931000402,
+    "mnt": 1796931004331,
     "prod_cust_eldiven": 1795134187189,
     "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_27": 1795134387306,
@@ -6242,10 +6242,10 @@
       "type": "tamir",
       "urgency": "acil",
       "desc": "buyuk tartinin paslanmazinin ayagi",
-      "status": "alindi",
+      "status": "tamamlandi",
       "dateText": "5 Aralık 2026 Cumartesi, 20:46",
       "createdAt": 1796492793422,
-      "updatedAt": 1796598405778
+      "updatedAt": 1796931004331
     },
     {
       "id": "mnt_1796492766299_lztq",
