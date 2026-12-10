@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T12:43:14.137Z",
-  "timestamp": 1796906593532,
+  "exportedAt": "2026-12-10T12:43:25.018Z",
+  "timestamp": 1796906604413,
   "deviceId": "dev_mauevnv_mxehy6cw",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
@@ -153,7 +153,7 @@
     "cat": 1796903612597,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
-    "cnt_persembe": 1796906583889,
+    "cnt_persembe": 1796906603000,
     "cnt_metro": 1794144391783,
     "cnt_pazartesi_sarf": 1796723896475,
     "rtag": 1795347901369,
@@ -3182,8 +3182,8 @@
         "notes": ""
       },
       "pr_11": {
-        "qty": "23",
-        "notes": "27"
+        "qty": "22",
+        "notes": ""
       },
       "pr_12": {
         "qty": "1",
@@ -4015,11 +4015,11 @@
     },
     "persembe": {
       "pr_1": {
-        "qty": "0.5",
+        "qty": "0.25",
         "notes": ""
       },
       "pr_13": {
-        "qty": "11",
+        "qty": "10",
         "notes": ""
       },
       "pr_2": {
@@ -4031,11 +4031,11 @@
         "notes": ""
       },
       "pr_5": {
-        "qty": "0.5",
+        "qty": "0.25",
         "notes": ""
       },
       "pr_6": {
-        "qty": "0",
+        "qty": "0.25",
         "notes": ""
       },
       "pr_10": {
@@ -4043,27 +4043,31 @@
         "notes": ""
       },
       "pr_11": {
-        "qty": "9",
-        "notes": "27"
+        "qty": "22",
+        "notes": ""
       },
       "pr_12": {
-        "qty": "0.5",
+        "qty": "1",
         "notes": ""
       },
       "pr_14": {
-        "qty": "11",
+        "qty": "7",
         "notes": ""
       },
       "pr_7": {
         "qty": "0.25",
-        "notes": "Yarın box"
+        "notes": "1 box"
       },
       "pr_8": {
         "qty": "0.25",
-        "notes": "1 gastro"
+        "notes": "Yarım gastro"
       },
       "pr_15": {
         "qty": "5",
+        "notes": ""
+      },
+      "pr_9": {
+        "qty": "3",
         "notes": ""
       }
     },
@@ -4318,7 +4322,7 @@
     "pazar": 1796575888178,
     "metro": 1794144391783,
     "sali": 1796819904405,
-    "persembe": 1796293064969,
+    "persembe": 1796906603000,
     "pazartesi_sarf": 1796723896475
   },
   "lastProductCounts": {
@@ -4508,19 +4512,19 @@
       "updatedAt": 1796819904405
     },
     "pr_1": {
-      "qty": "0.5",
+      "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_13": {
-      "qty": "11",
+      "qty": "10",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_2": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "cust_kabak": {
       "qty": "0",
@@ -4780,7 +4784,7 @@
     "pr_8": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "cust_beyaz_sarap_pirinc_sirkesi": {
       "qty": "0.5",
@@ -4845,47 +4849,47 @@
     "pr_3": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_5": {
-      "qty": "0.5",
+      "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_6": {
-      "qty": "0",
+      "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_10": {
       "qty": "1",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_11": {
-      "qty": "30",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
+      "qty": "22",
+      "dayId": "persembe",
+      "updatedAt": 1796906603000
     },
     "pr_12": {
-      "qty": "0.5",
+      "qty": "1",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_14": {
-      "qty": "11",
+      "qty": "7",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_7": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1796293064969
+      "updatedAt": 1796906603000
     },
     "pr_15": {
       "qty": "5",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
+      "dayId": "persembe",
+      "updatedAt": 1796906603000
     },
     "cust_eldiven": {
       "qty": "1",
@@ -4896,6 +4900,11 @@
       "qty": "1.5",
       "dayId": "sali",
       "updatedAt": 1796819904405
+    },
+    "pr_9": {
+      "qty": "3",
+      "dayId": "persembe",
+      "updatedAt": 1796906603000
     },
     "sl_35": {
       "qty": "0",
