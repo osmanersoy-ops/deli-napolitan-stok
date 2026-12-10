@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:34:08.957Z",
-  "timestamp": 1796902448805,
+  "exportedAt": "2026-12-10T11:34:27.805Z",
+  "timestamp": 1796902467653,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796902448793,
-    "cat": 1796902448793,
+    "prod": 1796902467638,
+    "cat": 1796902467638,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -273,7 +273,8 @@
     "prod_cust_1_4_150": 1796902381679,
     "prod_cust_biga_box": 1796902420787,
     "prod_cust_hamur_box": 1796902431548,
-    "prod_cust_kepce": 1796902448793
+    "prod_cust_kepce": 1796902448793,
+    "prod_cust_karistirma_kasigi": 1796902467638
   },
   "suppliers": [
     {
@@ -1221,6 +1222,17 @@
     {
       "id": "cust_kepce",
       "name": "Kepçe",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    {
+      "id": "cust_karistirma_kasigi",
+      "name": "Karıştırma Kaşığı",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
