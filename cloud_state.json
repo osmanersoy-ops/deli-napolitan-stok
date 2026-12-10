@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T11:32:27.154Z",
-  "timestamp": 1796902344687,
+  "exportedAt": "2026-12-10T11:32:44.846Z",
+  "timestamp": 1796902364695,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796902344673,
-    "cat": 1796902344673,
+    "prod": 1796902364682,
+    "cat": 1796902364682,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "cnt_metro": 1794144391783,
@@ -268,7 +268,8 @@
     "prod_cust_1_6_50": 1796902292145,
     "prod_cust_1_6_100": 1796902305851,
     "prod_cust_1_6_150": 1796902322050,
-    "prod_cust_1_6_200": 1796902344673
+    "prod_cust_1_6_200": 1796902344673,
+    "prod_cust_1_4_100": 1796902364682
   },
   "suppliers": [
     {
@@ -1161,6 +1162,17 @@
     {
       "id": "cust_1_6_200",
       "name": "1/6 200",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    {
+      "id": "cust_1_4_100",
+      "name": "1/4 100",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
