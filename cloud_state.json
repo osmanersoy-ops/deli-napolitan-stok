@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T09:11:11.902Z",
-  "timestamp": 1796893869373,
+  "exportedAt": "2026-12-10T09:11:25.805Z",
+  "timestamp": 1796893885461,
   "deviceId": "dev_xkmdxfa_mwrysg4x",
   "moduleTimestamps": {
     "cnt_hergun": 1796818683759,
@@ -200,7 +200,7 @@
     "shf_emp_alican_sali": 1795422051455,
     "shf_emp_alican_carsamba": 1796893840224,
     "shf_emp_alican_persembe": 1796835993826,
-    "shf_emp_alican_cuma": 1796547859077,
+    "shf_emp_alican_cuma": 1796893885450,
     "shf_emp_alican_cumartesi": 1796547874786,
     "shf_emp_alican_pazar": 1796547887248,
     "shf_emp_ali_pazartesi": 1795603173755,
@@ -217,7 +217,7 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "shf": 1796893869360,
+    "shf": 1796893885450,
     "cnt_pazartesi_sarf": 1796723896475,
     "ot": 1796332140581,
     "rdoc_acilis": 1796332025928,
@@ -5137,7 +5137,7 @@
       },
       "cuma": {
         "isOff": false,
-        "start": "10:30",
+        "start": "12:30",
         "end": "20:30"
       },
       "cumartesi": {
@@ -5266,7 +5266,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1796893869360,
+  "shiftTimestamp": 1796893885450,
   "countLists": [
     {
       "id": "hergun",
