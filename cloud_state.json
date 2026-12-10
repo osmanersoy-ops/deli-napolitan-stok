@@ -1,9 +1,9 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-10T12:41:06.896Z",
-  "timestamp": 1796906465384,
-  "deviceId": "dev_mauevnv_mxehy6cw",
+  "exportedAt": "2026-12-10T12:41:09.361Z",
+  "timestamp": 1796906467421,
+  "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
     "cnt_pazar": 1796575888178,
@@ -18,18 +18,16 @@
     "wsm_pazar": 1792967460558,
     "wsm": 1792967462680,
     "sd": 1792967388152,
-    "cl": 1796901082579,
-    "mnt": 1796742136593,
-    "ot": 1796332140581,
-    "rdoc_acilis": 1796900247219,
-    "rdoc_kapanis": 1796434565312,
     "sup": 1796901045400,
     "prod_cust_kabak": 1792969316562,
     "prod_cust_sili_biber": 1792967808268,
     "prod_cust_jumbo_karides": 1792968827915,
+    "prod_cust_baby_karides": 1793811910712,
+    "prod_cust_i_c_midye": 1793811902261,
     "prod_cust_dana_brisket_fume": 1792968037845,
     "prod_cust_dana_dil_fume": 1792968059064,
     "prod_cust_tiramisu": 1795134443638,
+    "prod_cust_sote_baby_karides": 1794179785320,
     "prod_cust_sote_jumbo_karides": 1795134440505,
     "prod_cust_pismis_dil_fume": 1795134435604,
     "prod_cust_izgaralanmis_kabak": 1792968441598,
@@ -52,10 +50,6 @@
     "prod_cust_yaprak_jelatin": 1792970032528,
     "prod_cust_cubuk_vanilya": 1795134289507,
     "prod_cust_portakal": 1792970248091,
-    "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
-    "prod_cust_patates": 1794358779227,
-    "prod_cust_eldiven": 1795134187189,
-    "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_18": 1792970300896,
     "prod_hg_1": 1792970300896,
     "prod_hg_2": 1792970300896,
@@ -65,7 +59,9 @@
     "prod_hg_6": 1792970300896,
     "prod_hg_7": 1792970300896,
     "prod_hg_8": 1792970300896,
+    "prod_hg_9": 1794358739689,
     "prod_hg_10": 1792970300896,
+    "prod_hg_11": 1796651461987,
     "prod_hg_13": 1792970300896,
     "prod_hg_14": 1792970300896,
     "prod_hg_15": 1796651408423,
@@ -107,6 +103,7 @@
     "prod_sl_30": 1792968801259,
     "prod_sl_31": 1794359153491,
     "prod_sl_33": 1792970300896,
+    "prod_sl_35": 1794179909579,
     "prod_pr_8": 1794359172098,
     "prod_pz_1": 1792970300896,
     "prod_pz_3": 1795134335940,
@@ -130,34 +127,15 @@
     "prod_pr_12": 1792970300896,
     "prod_pz_16": 1792969462468,
     "prod_pz_14": 1795134283056,
-    "prod_hg_27": 1795134387306,
-    "prod_hg_24": 1795134391306,
-    "prod_hg_29": 1795134402206,
-    "prod_hg_28": 1795134406404,
-    "prod_hg_25": 1795134419488,
-    "prod_hg_30": 1795134424639,
-    "prod_cust_baby_karides": 1793811910712,
-    "prod_cust_i_c_midye": 1793811902261,
-    "prod_cust_sote_baby_karides": 1794179785320,
-    "prod_hg_9": 1794358739689,
-    "prod_hg_11": 1796651461987,
-    "prod_sl_35": 1794179909579,
     "prod_pz_7": 1792969243614,
     "prod_pz_2": 1792969249064,
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod_hg_26": 1794358192908,
-    "prod_hg_21": 1794358724406,
     "prod": 1796903612597,
     "cat": 1796903612597,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
-    "cnt_persembe": 1796906454492,
-    "cnt_metro": 1794144391783,
-    "cnt_pazartesi_sarf": 1796723896475,
-    "rtag": 1795347901369,
-    "crec": 1795347901368,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -200,6 +178,7 @@
     "shf_emp_begum_cuma": 1793904518689,
     "shf_emp_begum_cumartesi": 1794179537864,
     "shf_emp_begum_pazar": 1793904518689,
+    "shf": 1796894056561,
     "shf_emp_alican_pazartesi": 1796893924283,
     "shf_emp_alican_sali": 1795422051455,
     "shf_emp_alican_carsamba": 1796893840224,
@@ -214,6 +193,35 @@
     "shf_emp_ali_cuma": 1796548216935,
     "shf_emp_ali_cumartesi": 1796547972664,
     "shf_emp_ali_pazar": 1796547978575,
+    "shf_emp_ozge_pazartesi": 1795603203028,
+    "shf_emp_ozge_sali": 1795603249396,
+    "shf_emp_ozge_carsamba": 1795603218787,
+    "shf_emp_ozge_persembe": 1795603225723,
+    "shf_emp_ozge_cuma": 1795603230971,
+    "shf_emp_ozge_cumartesi": 1795603234920,
+    "shf_emp_ozge_pazar": 1795603237529,
+    "cnt_metro": 1794144391783,
+    "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
+    "prod_cust_patates": 1794358779227,
+    "prod_hg_26": 1794358192908,
+    "prod_hg_21": 1794358724406,
+    "rtag": 1795347901369,
+    "crec": 1795347901368,
+    "cnt_persembe": 1796906454492,
+    "cl": 1796901082579,
+    "mnt": 1796742136593,
+    "prod_cust_eldiven": 1795134187189,
+    "prod_cust_donuk_ispanak": 1796651443053,
+    "prod_hg_27": 1795134387306,
+    "prod_hg_24": 1795134391306,
+    "prod_hg_29": 1795134402206,
+    "prod_hg_28": 1795134406404,
+    "prod_hg_25": 1795134419488,
+    "prod_hg_30": 1795134424639,
+    "ot": 1796332140581,
+    "rdoc_acilis": 1796900247219,
+    "rdoc_kapanis": 1796434565312,
+    "cnt_pazartesi_sarf": 1796723896475,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -228,7 +236,6 @@
     "shf_emp_eren_cuma": 1796043308519,
     "shf_emp_eren_cumartesi": 1796043331269,
     "shf_emp_eren_pazar": 1796043334653,
-    "shf": 1796894056561,
     "prod_cust_frenk_sogan": 1796900854433,
     "prod_cust_frenk_maydanoz": 1796900841239,
     "prod_cust_pizza_tabagi": 1796901113792,
@@ -2432,189 +2439,189 @@
       ]
     },
     "cust_i_likli_kemik_stok_suyu": {
-      "name": "İlikli Kemik Stok Suyu",
-      "unit": "Litre",
       "category": "Sos & Yağ",
-      "days": [
-        "sali"
-      ],
+      "supplierId": "sup_1791988183271",
       "supplierIds": [
         "sup_1791988183271",
         "sup_carsi_ve_migros"
       ],
-      "supplierId": "sup_1791988183271"
+      "unit": "Litre",
+      "name": "İlikli Kemik Stok Suyu",
+      "days": [
+        "sali"
+      ]
     },
     "cust_aluminyum_folyo": {
-      "name": "Alüminyum Folyo",
-      "unit": "Adet",
       "category": "Sarf Malzemeleri",
-      "days": [
-        "pazartesi_sarf"
-      ],
+      "supplierId": "sup_sarfci",
       "supplierIds": [
         "sup_sarfci"
       ],
-      "supplierId": "sup_sarfci"
+      "unit": "Adet",
+      "name": "Alüminyum Folyo",
+      "days": [
+        "pazartesi_sarf"
+      ]
     },
     "cust_bulasik_makinesi_konsantre_deterjan": {
-      "name": "Bulaşık Makinesi Konsantre Deterjan",
-      "unit": "Litre",
       "category": "Sarf Malzemeleri",
-      "days": [
-        "pazartesi_sarf"
-      ],
+      "supplierId": "sup_sarfci",
       "supplierIds": [
         "sup_sarfci"
       ],
-      "supplierId": "sup_sarfci"
+      "unit": "Litre",
+      "name": "Bulaşık Makinesi Konsantre Deterjan",
+      "days": [
+        "pazartesi_sarf"
+      ]
     },
     "cust_bulasik_makinesi_konsantre_parlatici": {
-      "name": "Bulaşık Makinesi Konsantre Parlatıcı",
-      "unit": "Litre",
       "category": "Sarf Malzemeleri",
-      "days": [
-        "pazartesi_sarf"
-      ],
+      "supplierId": "sup_sarfci",
       "supplierIds": [
         "sup_sarfci"
       ],
-      "supplierId": "sup_sarfci"
+      "unit": "Litre",
+      "name": "Bulaşık Makinesi Konsantre Parlatıcı",
+      "days": [
+        "pazartesi_sarf"
+      ]
     },
     "cust_firin_kagidi": {
-      "name": "Fırın Kağıdı",
-      "unit": "Paket",
       "category": "Sarf Malzemeleri",
-      "days": [
-        "pazartesi_sarf"
-      ],
+      "supplierId": "sup_sarfci",
       "supplierIds": [
         "sup_sarfci"
       ],
-      "supplierId": "sup_sarfci"
+      "unit": "Paket",
+      "name": "Fırın Kağıdı",
+      "days": [
+        "pazartesi_sarf"
+      ]
     },
     "cust_kagit_havlu_i_cten_cekmeli": {
-      "name": "Kağıt Havlu (İçten Çekmeli)",
-      "unit": "Paket",
       "category": "Sarf Malzemeleri",
-      "days": [
-        "pazartesi_sarf"
-      ],
+      "supplierId": "sup_sarfci",
       "supplierIds": [
         "sup_sarfci"
       ],
-      "supplierId": "sup_sarfci"
+      "unit": "Paket",
+      "name": "Kağıt Havlu (İçten Çekmeli)",
+      "days": [
+        "pazartesi_sarf"
+      ]
     },
     "cust_eldiven": {
-      "name": "Eldiven",
-      "unit": "Paket",
       "category": "Sarf Malzemeleri",
-      "days": [
-        "pazartesi_sarf"
-      ],
+      "supplierId": "sup_sarfci",
       "supplierIds": [
         "sup_sarfci"
       ],
-      "supplierId": "sup_sarfci"
+      "unit": "Paket",
+      "name": "Eldiven",
+      "days": [
+        "pazartesi_sarf"
+      ]
     },
     "cust_buzdolabi_poseti": {
-      "name": "Buzdolabı Poşeti",
-      "unit": "Paket",
       "category": "Sarf Malzemeleri",
-      "days": [],
+      "supplierId": "sup_carsi_ve_migros",
       "supplierIds": [
         "sup_carsi_ve_migros"
       ],
-      "supplierId": "sup_carsi_ve_migros"
+      "unit": "Paket",
+      "name": "Buzdolabı Poşeti",
+      "days": []
     },
     "cust_cubuk_vanilya": {
-      "name": "Çubuk Vanilya",
-      "unit": "Adet",
       "category": "Baharatlar ve Taze Otlar",
-      "days": [],
+      "supplierId": "sup_carsi_ve_migros",
       "supplierIds": [
         "sup_carsi_ve_migros",
         "sup_cosan_pasta",
         "sup_1791988183271"
       ],
-      "supplierId": "sup_carsi_ve_migros"
+      "unit": "Adet",
+      "name": "Çubuk Vanilya",
+      "days": []
     },
     "hg_27": {
-      "name": "Bolonez",
-      "unit": "Paket",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Paket",
+      "name": "Bolonez",
+      "days": [],
       "supplierId": ""
     },
     "hg_24": {
-      "name": "Doğranmış Ispanak",
-      "unit": "Box",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Box",
+      "name": "Doğranmış Ispanak",
+      "days": [],
       "supplierId": ""
     },
     "hg_29": {
-      "name": "Haşlanmış Nohut",
-      "unit": "Kuru KG",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Kuru KG",
+      "name": "Haşlanmış Nohut",
+      "days": [],
       "supplierId": ""
     },
     "hg_28": {
-      "name": "Humus",
-      "unit": "Box",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Box",
+      "name": "Humus",
+      "days": [],
       "supplierId": ""
     },
     "hg_25": {
-      "name": "Marine Beef",
-      "unit": "Paket",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Paket",
+      "name": "Marine Beef",
+      "days": [],
       "supplierId": ""
     },
     "hg_30": {
-      "name": "Panna Cotta",
-      "unit": "Porsiyon",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Porsiyon",
+      "name": "Panna Cotta",
+      "days": [],
       "supplierId": ""
     },
     "cust_pismis_dil_fume": {
-      "name": "Pişmiş Dil Füme",
-      "unit": "Porsiyon",
       "category": "Mise en Place",
-      "days": [],
       "supplierIds": [],
+      "unit": "Porsiyon",
+      "name": "Pişmiş Dil Füme",
+      "days": [],
       "supplierId": ""
     },
     "cust_kedi_dili": {
-      "name": "Kedi Dili",
-      "unit": "Paket",
       "category": "Kuru Depo",
-      "days": [],
+      "supplierId": "sup_1791988183271",
       "supplierIds": [
         "sup_1791988183271"
       ],
-      "supplierId": "sup_1791988183271"
+      "unit": "Paket",
+      "name": "Kedi Dili",
+      "days": []
     },
     "cust_donuk_ispanak": {
-      "name": "Donuk Ispanak",
-      "unit": "KG",
       "category": "-18 Stoğu",
-      "days": [
-        "sali"
-      ],
+      "supplierId": "sup_1791988183271",
       "supplierIds": [
         "sup_1791988183271"
       ],
-      "supplierId": "sup_1791988183271"
+      "unit": "KG",
+      "name": "Donuk Ispanak",
+      "days": [
+        "sali"
+      ]
     },
     "cust_frenk_sogan": {
       "category": "Baharatlar ve Taze Otlar",
@@ -3361,6 +3368,10 @@
       },
       "cust_cubuk_vanilya": {
         "qty": "1",
+        "notes": ""
+      },
+      "sl_35": {
+        "qty": "0",
         "notes": ""
       },
       "cust_taze_kekik": {
@@ -6012,6 +6023,43 @@
         "isOff": false,
         "start": "12:30",
         "end": "22:30"
+      }
+    },
+    "emp_ozge": {
+      "pazartesi": {
+        "isOff": false,
+        "start": "10:30",
+        "end": "20:30"
+      },
+      "sali": {
+        "isOff": false,
+        "start": "10:30",
+        "end": "20:30"
+      },
+      "carsamba": {
+        "isOff": true,
+        "start": "11:00",
+        "end": "21:00"
+      },
+      "persembe": {
+        "isOff": false,
+        "start": "10:30",
+        "end": "20:30"
+      },
+      "cuma": {
+        "isOff": true,
+        "start": "11:00",
+        "end": "21:00"
+      },
+      "cumartesi": {
+        "isOff": true,
+        "start": "11:00",
+        "end": "21:00"
+      },
+      "pazar": {
+        "isOff": true,
+        "start": "11:00",
+        "end": "21:00"
       }
     },
     "emp_ali_firat": {
