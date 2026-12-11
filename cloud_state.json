@@ -1,14 +1,15 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-11T11:47:25.891Z",
-  "timestamp": 1796989645772,
-  "deviceId": "dev_s9qugaf_mvlewwd5",
+  "exportedAt": "2026-12-11T12:53:31.057Z",
+  "timestamp": 1796993610451,
+  "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1796986747422,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
     "cnt_pazar": 1796575888178,
+    "sd": 1792967388152,
     "wsm_pazartesi": 1792967245661,
     "wsm_sali": 1792967395559,
     "wsm_carsamba": 1792967410608,
@@ -17,11 +18,12 @@
     "wsm_cumartesi": 1792967445208,
     "wsm_pazar": 1792967460558,
     "wsm": 1792967462680,
-    "sd": 1792967388152,
     "sup": 1796901045400,
     "prod_cust_kabak": 1792969316562,
     "prod_cust_sili_biber": 1792967808268,
     "prod_cust_jumbo_karides": 1792968827915,
+    "prod_cust_baby_karides": 1793811910712,
+    "prod_cust_i_c_midye": 1793811902261,
     "prod_cust_dana_brisket_fume": 1792968037845,
     "prod_cust_dana_dil_fume": 1792968059064,
     "prod_cust_tiramisu": 1795134443638,
@@ -125,8 +127,6 @@
     "prod_pr_12": 1792970300896,
     "prod_pz_16": 1792969462468,
     "prod_pz_14": 1795134283056,
-    "prod_cust_baby_karides": 1793811910712,
-    "prod_cust_i_c_midye": 1793811902261,
     "prod_pz_7": 1792969243614,
     "prod_pz_2": 1792969249064,
     "prod_pz_9": 1792969253280,
@@ -178,7 +178,6 @@
     "shf_emp_begum_cuma": 1793904518689,
     "shf_emp_begum_cumartesi": 1794179537864,
     "shf_emp_begum_pazar": 1793904518689,
-    "shf": 1796894056561,
     "shf_emp_alican_pazartesi": 1796893924283,
     "shf_emp_alican_sali": 1795422051455,
     "shf_emp_alican_carsamba": 1796893840224,
@@ -200,28 +199,29 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "cl": 1796901082579,
-    "mnt": 1796931008599,
-    "ot": 1796975878391,
-    "rdoc_acilis": 1796900247219,
-    "rdoc_kapanis": 1796434565312,
+    "shf": 1796894056561,
+    "cnt_metro": 1794144391783,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_cust_patates": 1794358779227,
+    "prod_hg_26": 1794358192908,
+    "prod_hg_21": 1794358724406,
+    "rtag": 1795347901369,
+    "crec": 1795347901368,
+    "cnt_persembe": 1796906603000,
+    "cl": 1796901082579,
+    "mnt": 1796931008599,
     "prod_cust_eldiven": 1795134187189,
-    "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_27": 1795134387306,
     "prod_hg_24": 1795134391306,
+    "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_29": 1795134402206,
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "prod_hg_26": 1794358192908,
-    "prod_hg_21": 1794358724406,
-    "cnt_persembe": 1796906603000,
-    "cnt_metro": 1794144391783,
+    "rdoc_acilis": 1796900247219,
+    "rdoc_kapanis": 1796434565312,
     "cnt_pazartesi_sarf": 1796723896475,
-    "rtag": 1795347901369,
-    "crec": 1795347901368,
+    "ot": 1796975878391,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -2487,17 +2487,17 @@
       ]
     },
     "cust_i_likli_kemik_stok_suyu": {
+      "name": "İlikli Kemik Stok Suyu",
+      "unit": "Litre",
       "category": "Sos & Yağ",
-      "supplierId": "sup_1791988183271",
+      "days": [
+        "sali"
+      ],
       "supplierIds": [
         "sup_1791988183271",
         "sup_carsi_ve_migros"
       ],
-      "unit": "Litre",
-      "name": "İlikli Kemik Stok Suyu",
-      "days": [
-        "sali"
-      ]
+      "supplierId": "sup_1791988183271"
     },
     "cust_aluminyum_folyo": {
       "category": "Sarf Malzemeleri",
@@ -2660,16 +2660,16 @@
       "days": []
     },
     "cust_donuk_ispanak": {
+      "name": "Donuk Ispanak",
+      "unit": "KG",
       "category": "-18 Stoğu",
-      "supplierId": "sup_1791988183271",
+      "days": [
+        "sali"
+      ],
       "supplierIds": [
         "sup_1791988183271"
       ],
-      "unit": "KG",
-      "name": "Donuk Ispanak",
-      "days": [
-        "sali"
-      ]
+      "supplierId": "sup_1791988183271"
     },
     "cust_frenk_sogan": {
       "category": "Baharatlar ve Taze Otlar",
@@ -2715,23 +2715,23 @@
       "supplierId": ""
     },
     "cust_degirmen_tuzluj": {
-      "category": "Ekipmanlar",
-      "supplierIds": [],
-      "unit": "Adet",
       "name": "Değirmen Baharatlık (Mutfak)",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
       "days": [
         "yillik_ekipman"
       ],
+      "supplierIds": [],
       "supplierId": ""
     },
     "cust_aci_yag_yagdanlik": {
-      "category": "Ekipmanlar",
-      "supplierIds": [],
-      "unit": "Adet",
       "name": "Acı Yağ Yağdanlık",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
       "days": [
         "yillik_ekipman"
       ],
+      "supplierIds": [],
       "supplierId": ""
     }
   },
