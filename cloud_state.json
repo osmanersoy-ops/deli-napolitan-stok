@@ -1,14 +1,14 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-11T10:34:57.712Z",
-  "timestamp": 1796985297108,
-  "deviceId": "dev_9hg13jx_mw7v2jf7",
+  "exportedAt": "2026-12-11T10:43:59.480Z",
+  "timestamp": 1796985838393,
+  "deviceId": "dev_5yxsqly_mvle6qpu",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
-    "cnt_pazar": 1796575888178,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
+    "cnt_pazar": 1796575888178,
     "wsm_pazartesi": 1792967245661,
     "wsm_sali": 1792967395559,
     "wsm_carsamba": 1792967410608,
@@ -22,6 +22,8 @@
     "prod_cust_kabak": 1792969316562,
     "prod_cust_sili_biber": 1792967808268,
     "prod_cust_jumbo_karides": 1792968827915,
+    "prod_cust_baby_karides": 1793811910712,
+    "prod_cust_i_c_midye": 1793811902261,
     "prod_cust_dana_brisket_fume": 1792968037845,
     "prod_cust_dana_dil_fume": 1792968059064,
     "prod_cust_tiramisu": 1795134443638,
@@ -125,8 +127,6 @@
     "prod_pr_12": 1792970300896,
     "prod_pz_16": 1792969462468,
     "prod_pz_14": 1795134283056,
-    "prod_cust_baby_karides": 1793811910712,
-    "prod_cust_i_c_midye": 1793811902261,
     "prod_pz_7": 1792969243614,
     "prod_pz_2": 1792969249064,
     "prod_pz_9": 1792969253280,
@@ -136,8 +136,31 @@
     "cat": 1796981708772,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
-    "cnt_metro": 1794144391783,
+    "shf": 1796894056561,
+    "shf_emp_osman_pazartesi": 1794833987281,
+    "shf_emp_selim_pazartesi": 1796150267791,
     "shf_emp_baha_pazartesi": 1793820260701,
+    "shf_emp_alican_pazartesi": 1796893924283,
+    "shf_emp_alican_sali": 1795422051455,
+    "shf_emp_alican_carsamba": 1796893840224,
+    "shf_emp_alican_persembe": 1796835993826,
+    "shf_emp_alican_cuma": 1796893889567,
+    "shf_emp_alican_cumartesi": 1796893897797,
+    "shf_emp_alican_pazar": 1796893904214,
+    "shf_emp_ali_pazartesi": 1795603173755,
+    "shf_emp_ali_sali": 1795603159152,
+    "shf_emp_ali_carsamba": 1796547955385,
+    "shf_emp_ali_persembe": 1795422064776,
+    "shf_emp_ali_cuma": 1796548216935,
+    "shf_emp_ali_cumartesi": 1796547972664,
+    "shf_emp_ali_pazar": 1796547978575,
+    "shf_emp_ozge_pazartesi": 1793877135627,
+    "shf_emp_ozge_sali": 1793877135627,
+    "shf_emp_ozge_carsamba": 1793877135627,
+    "shf_emp_ozge_persembe": 1793877135627,
+    "shf_emp_ozge_cuma": 1793877135627,
+    "shf_emp_ozge_cumartesi": 1793877135627,
+    "shf_emp_ozge_pazar": 1793877135627,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
     "shf_emp_baha_persembe": 1793904518689,
@@ -151,14 +174,12 @@
     "shf_emp_mehmet_cuma": 1793904518689,
     "shf_emp_mehmet_cumartesi": 1793904518689,
     "shf_emp_mehmet_pazar": 1793904518689,
-    "shf_emp_osman_pazartesi": 1794833987281,
     "shf_emp_osman_sali": 1793904518689,
     "shf_emp_osman_carsamba": 1793904518689,
     "shf_emp_osman_persembe": 1793904518689,
     "shf_emp_osman_cuma": 1793904518689,
     "shf_emp_osman_cumartesi": 1793904518689,
     "shf_emp_osman_pazar": 1793904518689,
-    "shf_emp_selim_pazartesi": 1796150267791,
     "shf_emp_selim_sali": 1793904518689,
     "shf_emp_selim_carsamba": 1793904518689,
     "shf_emp_selim_persembe": 1796150274205,
@@ -179,37 +200,16 @@
     "shf_emp_begum_cuma": 1793904518689,
     "shf_emp_begum_cumartesi": 1794179537864,
     "shf_emp_begum_pazar": 1793904518689,
-    "shf_emp_alican_pazartesi": 1796893924283,
-    "shf_emp_alican_sali": 1795422051455,
-    "shf_emp_alican_carsamba": 1796893840224,
-    "shf_emp_alican_persembe": 1796835993826,
-    "shf_emp_alican_cuma": 1796893889567,
-    "shf_emp_alican_cumartesi": 1796893897797,
-    "shf_emp_alican_pazar": 1796893904214,
-    "shf_emp_ali_pazartesi": 1795603173755,
-    "shf_emp_ali_sali": 1795603159152,
-    "shf_emp_ali_carsamba": 1796547955385,
-    "shf_emp_ali_persembe": 1795422064776,
-    "shf_emp_ali_cuma": 1796548216935,
-    "shf_emp_ali_cumartesi": 1796547972664,
-    "shf_emp_ali_pazar": 1796547978575,
-    "shf_emp_ozge_pazartesi": 1795603203028,
-    "shf_emp_ozge_sali": 1795603249396,
-    "shf_emp_ozge_carsamba": 1795603218787,
-    "shf_emp_ozge_persembe": 1795603225723,
-    "shf_emp_ozge_cuma": 1795603230971,
-    "shf_emp_ozge_cumartesi": 1795603234920,
-    "shf_emp_ozge_pazar": 1795603237529,
-    "shf": 1796894056561,
+    "cnt_metro": 1794144391783,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_cust_patates": 1794358779227,
     "prod_hg_26": 1794358192908,
     "prod_hg_21": 1794358724406,
     "rtag": 1795347901369,
     "crec": 1795347901368,
-    "cl": 1796901082579,
-    "mnt": 1796931004331,
     "cnt_persembe": 1796906603000,
+    "cl": 1796901082579,
+    "mnt": 1796931008599,
     "prod_cust_eldiven": 1795134187189,
     "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_27": 1795134387306,
@@ -219,9 +219,9 @@
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
     "cnt_pazartesi_sarf": 1796723896475,
+    "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
-    "ot": 1796975878391,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -2935,128 +2935,6 @@
         "notes": ""
       }
     },
-    "pazar": {
-      "cust_dana_brisket_fume": {
-        "qty": "1.5",
-        "notes": ""
-      },
-      "pz_3": {
-        "qty": "1",
-        "notes": ""
-      },
-      "cust_dana_dil_fume": {
-        "qty": "0.5",
-        "notes": ""
-      },
-      "pz_1": {
-        "qty": "1",
-        "notes": ""
-      },
-      "pz_4": {
-        "qty": "2",
-        "notes": ""
-      },
-      "pz_5": {
-        "qty": "2",
-        "notes": ""
-      },
-      "pz_8": {
-        "qty": "0.25",
-        "notes": ""
-      },
-      "pz_10": {
-        "qty": "1",
-        "notes": ""
-      },
-      "pz_11": {
-        "qty": "2.5",
-        "notes": ""
-      },
-      "pz_12": {
-        "qty": "0.5",
-        "notes": ""
-      },
-      "pz_6": {
-        "qty": "0.5",
-        "notes": ""
-      },
-      "cust_hopla_sivi_santi_bitkisel_krema": {
-        "qty": "3",
-        "notes": ""
-      },
-      "pz_14": {
-        "qty": "6",
-        "notes": ""
-      },
-      "pz_16": {
-        "qty": "1.5",
-        "notes": ""
-      },
-      "cust_yaprak_jelatin": {
-        "qty": "3",
-        "notes": ""
-      },
-      "cust_cubuk_vanilya": {
-        "qty": "0",
-        "notes": ""
-      },
-      "cust_bulasik_makinesi_konsantre_deterjan": {
-        "qty": "0",
-        "notes": ""
-      },
-      "cust_bulasik_makinesi_konsantre_parlatici": {
-        "qty": "3",
-        "notes": ""
-      },
-      "cust_aluminyum_folyo": {
-        "qty": "1",
-        "notes": ""
-      },
-      "cust_firin_kagidi": {
-        "qty": "1",
-        "notes": ""
-      },
-      "cust_strec_film": {
-        "qty": "3",
-        "notes": ""
-      },
-      "cust_buzdolabi_poseti": {
-        "qty": "0.5",
-        "notes": ""
-      },
-      "cust_kagit_havlu_i_cten_cekmeli": {
-        "qty": "4",
-        "notes": ""
-      },
-      "cust_sikma_torbasi_krema_torbasi": {
-        "qty": "0.5",
-        "notes": ""
-      },
-      "sl_1": {
-        "qty": "6",
-        "notes": ""
-      },
-      "sl_8": {
-        "qty": "1",
-        "notes": ""
-      },
-      "pr_15": {
-        "qty": "5",
-        "notes": ""
-      },
-      "sl_29": {
-        "qty": "3",
-        "notes": ""
-      },
-      "sl_34": {
-        "qty": "5",
-        "notes": ""
-      },
-      "pr_11": {
-        "qty": "30",
-        "notes": ""
-      }
-    },
     "sali": {
       "sl_2": {
         "qty": "3.5",
@@ -3282,6 +3160,128 @@
       },
       "pr_9": {
         "qty": "3",
+        "notes": ""
+      }
+    },
+    "pazar": {
+      "cust_dana_brisket_fume": {
+        "qty": "1.5",
+        "notes": ""
+      },
+      "pz_3": {
+        "qty": "1",
+        "notes": ""
+      },
+      "cust_dana_dil_fume": {
+        "qty": "0.5",
+        "notes": ""
+      },
+      "pz_1": {
+        "qty": "1",
+        "notes": ""
+      },
+      "pz_4": {
+        "qty": "2",
+        "notes": ""
+      },
+      "pz_5": {
+        "qty": "2",
+        "notes": ""
+      },
+      "pz_8": {
+        "qty": "0.25",
+        "notes": ""
+      },
+      "pz_10": {
+        "qty": "1",
+        "notes": ""
+      },
+      "pz_11": {
+        "qty": "2.5",
+        "notes": ""
+      },
+      "pz_12": {
+        "qty": "0.5",
+        "notes": ""
+      },
+      "pz_6": {
+        "qty": "0.5",
+        "notes": ""
+      },
+      "cust_hopla_sivi_santi_bitkisel_krema": {
+        "qty": "3",
+        "notes": ""
+      },
+      "pz_14": {
+        "qty": "6",
+        "notes": ""
+      },
+      "pz_16": {
+        "qty": "1.5",
+        "notes": ""
+      },
+      "cust_yaprak_jelatin": {
+        "qty": "3",
+        "notes": ""
+      },
+      "cust_cubuk_vanilya": {
+        "qty": "0",
+        "notes": ""
+      },
+      "cust_bulasik_makinesi_konsantre_deterjan": {
+        "qty": "0",
+        "notes": ""
+      },
+      "cust_bulasik_makinesi_konsantre_parlatici": {
+        "qty": "3",
+        "notes": ""
+      },
+      "cust_aluminyum_folyo": {
+        "qty": "1",
+        "notes": ""
+      },
+      "cust_firin_kagidi": {
+        "qty": "1",
+        "notes": ""
+      },
+      "cust_strec_film": {
+        "qty": "3",
+        "notes": ""
+      },
+      "cust_buzdolabi_poseti": {
+        "qty": "0.5",
+        "notes": ""
+      },
+      "cust_kagit_havlu_i_cten_cekmeli": {
+        "qty": "4",
+        "notes": ""
+      },
+      "cust_sikma_torbasi_krema_torbasi": {
+        "qty": "0.5",
+        "notes": ""
+      },
+      "sl_1": {
+        "qty": "6",
+        "notes": ""
+      },
+      "sl_8": {
+        "qty": "1",
+        "notes": ""
+      },
+      "pr_15": {
+        "qty": "5",
+        "notes": ""
+      },
+      "sl_29": {
+        "qty": "3",
+        "notes": ""
+      },
+      "sl_34": {
+        "qty": "5",
+        "notes": ""
+      },
+      "pr_11": {
+        "qty": "30",
         "notes": ""
       }
     },
@@ -4405,61 +4405,6 @@
     "pazartesi_sarf": 1796723896475
   },
   "lastProductCounts": {
-    "pz_1": {
-      "qty": "1",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_3": {
-      "qty": "1",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_4": {
-      "qty": "2",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_5": {
-      "qty": "2",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_6": {
-      "qty": "0.5",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_8": {
-      "qty": "0.25",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_10": {
-      "qty": "1",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_11": {
-      "qty": "2.5",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_12": {
-      "qty": "0.5",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_14": {
-      "qty": "6",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
-    "pz_16": {
-      "qty": "1.5",
-      "dayId": "pazar",
-      "updatedAt": 1796575888178
-    },
     "hg_1": {
       "qty": "0",
       "dayId": "hergun",
@@ -4585,6 +4530,16 @@
       "dayId": "hergun",
       "updatedAt": 1796905493952
     },
+    "pz_3": {
+      "qty": "1",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_4": {
+      "qty": "2",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
     "sl_2": {
       "qty": "3.5",
       "dayId": "sali",
@@ -4604,6 +4559,51 @@
       "qty": "0.25",
       "dayId": "persembe",
       "updatedAt": 1796906603000
+    },
+    "pz_1": {
+      "qty": "1",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_5": {
+      "qty": "2",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_6": {
+      "qty": "0.5",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_8": {
+      "qty": "0.25",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_10": {
+      "qty": "1",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_11": {
+      "qty": "2.5",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_12": {
+      "qty": "0.5",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_14": {
+      "qty": "6",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
+    },
+    "pz_16": {
+      "qty": "1.5",
+      "dayId": "pazar",
+      "updatedAt": 1796575888178
     },
     "cust_kabak": {
       "qty": "0",
@@ -6109,36 +6109,36 @@
     "emp_ozge": {
       "pazartesi": {
         "isOff": false,
-        "start": "10:30",
-        "end": "20:30"
+        "start": "11:00",
+        "end": "21:00"
       },
       "sali": {
         "isOff": false,
-        "start": "10:30",
-        "end": "20:30"
+        "start": "11:00",
+        "end": "21:00"
       },
       "carsamba": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       },
       "persembe": {
         "isOff": false,
-        "start": "10:30",
-        "end": "20:30"
+        "start": "11:00",
+        "end": "21:00"
       },
       "cuma": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       },
       "cumartesi": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       },
       "pazar": {
-        "isOff": true,
+        "isOff": false,
         "start": "11:00",
         "end": "21:00"
       }
@@ -6320,10 +6320,10 @@
       "type": "malzeme",
       "urgency": "kisa_zamanda",
       "desc": "kurek askisini yenileyelim",
-      "status": "alindi",
+      "status": "hazirlaniyor",
       "dateText": "5 Aralık 2026 Cumartesi, 20:46",
       "createdAt": 1796492766299,
-      "updatedAt": 1796598410960
+      "updatedAt": 1796931008599
     },
     {
       "id": "mnt_1795615204990_evlx",
