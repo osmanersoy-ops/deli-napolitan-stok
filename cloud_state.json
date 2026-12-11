@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-11T09:34:48.132Z",
-  "timestamp": 1796981685602,
+  "exportedAt": "2026-12-11T09:35:08.932Z",
+  "timestamp": 1796981708780,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
@@ -132,8 +132,8 @@
     "prod_pz_9": 1792969253280,
     "prod_hg_12": 1792969281163,
     "prod_hg_31": 1792969299230,
-    "prod": 1796981685596,
-    "cat": 1796981685596,
+    "prod": 1796981708772,
+    "cat": 1796981708772,
     "rst_sali": 1793811787129,
     "cnt_sali": 1796819904405,
     "shf_emp_baha_pazartesi": 1793820260701,
@@ -302,7 +302,8 @@
     "prod_cust_tiramisu_tabagi": 1796903576456,
     "prod_cust_degirmen_tuzluj": 1796981622552,
     "prod_cust_degirmen_baharatlik_servis": 1796981640092,
-    "prod_cust_aci_yag_yagdanlik": 1796981685596
+    "prod_cust_aci_yag_yagdanlik": 1796981685596,
+    "prod_cust_servis_cam_sosluk": 1796981708772
   },
   "suppliers": [
     {
@@ -1574,6 +1575,17 @@
     {
       "id": "cust_aci_yag_yagdanlik",
       "name": "Acı Yağ Yağdanlık",
+      "unit": "Adet",
+      "category": "Ekipmanlar",
+      "days": [
+        "yillik_ekipman"
+      ],
+      "supplierIds": [],
+      "supplierId": ""
+    },
+    {
+      "id": "cust_servis_cam_sosluk",
+      "name": "Servis Cam Sosluk",
       "unit": "Adet",
       "category": "Ekipmanlar",
       "days": [
