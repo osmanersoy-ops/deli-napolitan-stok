@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-11T07:52:15.610Z",
-  "timestamp": 1796975535006,
+  "exportedAt": "2026-12-11T07:57:58.419Z",
+  "timestamp": 1796975878392,
   "deviceId": "dev_xkmdxfa_mwrysg4x",
   "moduleTimestamps": {
     "cnt_hergun": 1796905493952,
@@ -219,7 +219,7 @@
     "shf_emp_ozge_pazar": 1795603237529,
     "shf": 1796894056561,
     "cnt_pazartesi_sarf": 1796723896475,
-    "ot": 1796332140581,
+    "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
@@ -6261,17 +6261,6 @@
       "isRead": false,
       "createdAt": 1795727207821,
       "updatedAt": 1795727207821
-    },
-    {
-      "id": "ot_1795444882394_baud",
-      "employeeName": "Alican Turgut",
-      "day": 23,
-      "month": "Kasım",
-      "hours": 5,
-      "minutes": 20,
-      "isRead": false,
-      "createdAt": 1795444882394,
-      "updatedAt": 1795444882394
     }
   ],
   "deletedOvertimeRecordIds": [
@@ -6279,7 +6268,8 @@
     "ot_1795434406512_1c63",
     "ot_1795434591262_r9c4",
     "ot_1795449200495_mw9q",
-    "ot_1795449067872_n5ii"
+    "ot_1795449067872_n5ii",
+    "ot_1795444882394_baud"
   ],
   "routineDocs": {
     "acilis": {
