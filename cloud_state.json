@@ -1,14 +1,14 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-13T16:01:48.386Z",
-  "timestamp": 1797177707782,
+  "exportedAt": "2026-12-13T16:02:15.580Z",
+  "timestamp": 1797177734676,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1797160116250,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
-    "cnt_pazar": 1797177674585,
+    "cnt_pazar": 1797177732123,
     "sd": 1792967388152,
     "wsm_pazartesi": 1792967245661,
     "wsm_sali": 1792967395559,
@@ -3277,7 +3277,7 @@
         "notes": ""
       },
       "sl_34": {
-        "qty": "5",
+        "qty": "11",
         "notes": ""
       },
       "pr_11": {
