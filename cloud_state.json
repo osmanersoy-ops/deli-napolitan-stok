@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-13T15:19:32.923Z",
-  "timestamp": 1797175169018,
+  "exportedAt": "2026-12-13T15:19:39.064Z",
+  "timestamp": 1797175177760,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1797160116250,
@@ -2981,7 +2981,7 @@
         "notes": ""
       },
       "cust_hopla_sivi_santi_bitkisel_krema": {
-        "qty": 12,
+        "qty": "12",
         "notes": ""
       },
       "pz_14": {
