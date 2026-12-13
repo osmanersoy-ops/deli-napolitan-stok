@@ -1,14 +1,14 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-13T16:00:26.826Z",
-  "timestamp": 1797177622216,
+  "exportedAt": "2026-12-13T16:00:30.736Z",
+  "timestamp": 1797177629833,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1797160116250,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
-    "cnt_pazar": 1797177621407,
+    "cnt_pazar": 1797177628237,
     "sd": 1792967388152,
     "wsm_pazartesi": 1792967245661,
     "wsm_sali": 1792967395559,
@@ -3165,11 +3165,11 @@
     },
     "pazar": {
       "cust_dana_brisket_fume": {
-        "qty": 2.5,
+        "qty": "2.5",
         "notes": ""
       },
       "pz_3": {
-        "qty": 1.5,
+        "qty": "1",
         "notes": ""
       },
       "cust_dana_dil_fume": {
@@ -3177,7 +3177,7 @@
         "notes": ""
       },
       "pz_1": {
-        "qty": "1",
+        "qty": "1.5",
         "notes": ""
       },
       "pz_4": {
@@ -3269,7 +3269,7 @@
         "notes": ""
       },
       "pr_15": {
-        "qty": "5",
+        "qty": "1",
         "notes": ""
       },
       "sl_29": {
