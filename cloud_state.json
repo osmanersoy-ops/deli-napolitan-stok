@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-15T14:28:20.813Z",
-  "timestamp": 1797344900658,
+  "exportedAt": "2026-12-15T14:28:23.640Z",
+  "timestamp": 1797344903485,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1797336983765,
@@ -200,7 +200,7 @@
     "shf_emp_ozge_cuma": 1793877135627,
     "shf_emp_ozge_cumartesi": 1793877135627,
     "shf_emp_ozge_pazar": 1793877135627,
-    "shf": 1797344900654,
+    "shf": 1797344903482,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_hg_26": 1794358192908,
     "prod_hg_21": 1794358724406,
@@ -5820,14 +5820,14 @@
       "position": "mutfak"
     },
     {
-      "id": "emp_selim",
-      "name": "Murat",
+      "id": "emp_kemal",
+      "name": "Kemal",
       "order": 4,
       "position": "mutfak"
     },
     {
-      "id": "emp_kemal",
-      "name": "Kemal",
+      "id": "emp_selim",
+      "name": "Murat",
       "order": 5,
       "position": "mutfak"
     },
@@ -5840,25 +5840,25 @@
     {
       "id": "emp_alican",
       "name": "Alican",
-      "order": 10,
+      "order": 7,
       "position": "servis"
     },
     {
       "id": "emp_ali",
       "name": "Ali",
-      "order": 12,
+      "order": 8,
       "position": "servis"
     },
     {
       "id": "emp_ali_firat",
       "name": "Ali Fırat",
-      "order": 13,
+      "order": 9,
       "position": "servis"
     },
     {
       "id": "emp_eren",
       "name": "Eren",
-      "order": 14,
+      "order": 10,
       "position": "servis"
     }
   ],
@@ -6274,7 +6274,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1797344900654,
+  "shiftTimestamp": 1797344903482,
   "countLists": [
     {
       "id": "hergun",
