@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-15T09:40:47.203Z",
-  "timestamp": 1797327646902,
+  "exportedAt": "2026-12-15T09:53:06.817Z",
+  "timestamp": 1797328386665,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1797248367672,
@@ -205,8 +205,8 @@
     "prod_cust_patates": 1794358779227,
     "prod_hg_26": 1794358192908,
     "prod_hg_21": 1794358724406,
-    "rtag": 1795347901369,
-    "crec": 1795347901368,
+    "rtag": 1797328386665,
+    "crec": 1797328386663,
     "cnt_persembe": 1796906603000,
     "cl": 1796901082579,
     "mnt": 1797082243791,
@@ -5001,7 +5001,8 @@
     "crec_humus_5324": "Sote ve Pişirme",
     "crec_aci_biber_receli_3655": "Sote ve Pişirme",
     "crec_straccitaella_2386": "Topping Sos",
-    "crec_balsamic_vinegret_3541": "Topping Sos"
+    "crec_balsamic_vinegret_3541": "Topping Sos",
+    "crec_dil_marinasyon_6663": "Sote ve Pişirme"
   },
   "customRecipes": [
     {
@@ -5733,6 +5734,65 @@
       ],
       "updatedAt": 1794426043541,
       "createdAt": 1794426043541
+    },
+    {
+      "id": "crec_dil_marinasyon_6663",
+      "name": "Dil Marinasyon",
+      "tag": "Sote ve Pişirme",
+      "desc": "",
+      "instructions": "Tüm malzemeleri benmaride 15-20dk aromalandır. (Dil üretimini ustaya sor.)",
+      "baseIngredient": {
+        "name": "Füme Dil",
+        "baseQty": 1000,
+        "unit": "g",
+        "note": "Ana malzeme (tüm oranların bazı)"
+      },
+      "ingredients": [
+        {
+          "id": "ing_2_661",
+          "name": "Tuzlu Tereyağ",
+          "baseQty": 500,
+          "unit": "g",
+          "note": ""
+        },
+        {
+          "id": "ing_3_663",
+          "name": "Püre Sarımsak",
+          "baseQty": 30,
+          "unit": "g",
+          "note": ""
+        },
+        {
+          "id": "ing_4_663",
+          "name": "Teze Kekik",
+          "baseQty": 10,
+          "unit": "g",
+          "note": "Dalları dahil"
+        },
+        {
+          "id": "ing_5_663",
+          "name": "Portakal Zest",
+          "baseQty": 15,
+          "unit": "g",
+          "note": ""
+        },
+        {
+          "id": "ing_6_663",
+          "name": "Portakal Suyu",
+          "baseQty": 15,
+          "unit": "g",
+          "note": ""
+        },
+        {
+          "id": "ing_7_663",
+          "name": "Taze Karabiber",
+          "baseQty": 0.75,
+          "unit": "g",
+          "note": "Değirmen"
+        }
+      ],
+      "updatedAt": 1797328386663,
+      "createdAt": 1797328386663
     }
   ],
   "deletedCustomRecipeIds": [],
