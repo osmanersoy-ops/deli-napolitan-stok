@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-15T14:28:07.997Z",
-  "timestamp": 1797344887668,
+  "exportedAt": "2026-12-15T14:28:20.813Z",
+  "timestamp": 1797344900658,
   "deviceId": "dev_uxetyvk_mvtzuqrz",
   "moduleTimestamps": {
     "cnt_hergun": 1797336983765,
@@ -200,7 +200,7 @@
     "shf_emp_ozge_cuma": 1793877135627,
     "shf_emp_ozge_cumartesi": 1793877135627,
     "shf_emp_ozge_pazar": 1793877135627,
-    "shf": 1797344878233,
+    "shf": 1797344900654,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_hg_26": 1794358192908,
     "prod_hg_21": 1794358724406,
@@ -5821,7 +5821,7 @@
     },
     {
       "id": "emp_selim",
-      "name": "Selim",
+      "name": "Murat",
       "order": 4,
       "position": "mutfak"
     },
@@ -6274,7 +6274,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1797344878233,
+  "shiftTimestamp": 1797344900654,
   "countLists": [
     {
       "id": "hergun",
