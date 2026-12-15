@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-15T12:16:23.770Z",
-  "timestamp": 1797336983765,
+  "exportedAt": "2026-12-15T12:16:27.917Z",
+  "timestamp": 1797336987315,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1797336983765,
@@ -2876,11 +2876,11 @@
         "notes": ""
       },
       "hg_22": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_23": {
-        "qty": 2.5,
+        "qty": "2.5",
         "notes": ""
       },
       "hg_24": {
@@ -2920,7 +2920,7 @@
         "notes": ""
       },
       "cust_izgaralanmis_kabak": {
-        "qty": 1,
+        "qty": "1",
         "notes": "1 box"
       },
       "cust_patates": {
@@ -3567,11 +3567,11 @@
         "notes": ""
       },
       "hg_22": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_23": {
-        "qty": 2.5,
+        "qty": "2.5",
         "notes": ""
       },
       "hg_24": {
@@ -3611,7 +3611,7 @@
         "notes": ""
       },
       "cust_izgaralanmis_kabak": {
-        "qty": 1,
+        "qty": "1",
         "notes": "1 box"
       },
       "cust_patates": {
@@ -4535,12 +4535,12 @@
       "updatedAt": 1797336983765
     },
     "hg_22": {
-      "qty": 1.5,
+      "qty": "1.5",
       "dayId": "hergun",
       "updatedAt": 1797336983765
     },
     "hg_23": {
-      "qty": 2.5,
+      "qty": "2.5",
       "dayId": "hergun",
       "updatedAt": 1797336983765
     },
@@ -4630,7 +4630,7 @@
       "updatedAt": 1797336983765
     },
     "cust_izgaralanmis_kabak": {
-      "qty": 1,
+      "qty": "1",
       "dayId": "hergun",
       "updatedAt": 1797336983765
     },
