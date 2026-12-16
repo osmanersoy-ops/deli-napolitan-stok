@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-16T12:09:48.995Z",
-  "timestamp": 1797422988158,
+  "exportedAt": "2026-12-16T12:09:56.746Z",
+  "timestamp": 1797422996141,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1797422988158,
@@ -2868,7 +2868,7 @@
         "notes": ""
       },
       "hg_20": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_19": {
@@ -2876,11 +2876,11 @@
         "notes": ""
       },
       "hg_22": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_23": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_24": {
@@ -3563,7 +3563,7 @@
         "notes": ""
       },
       "hg_20": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_19": {
@@ -3571,11 +3571,11 @@
         "notes": ""
       },
       "hg_22": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_23": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "hg_24": {
@@ -4534,17 +4534,17 @@
       "updatedAt": 1797422988158
     },
     "hg_20": {
-      "qty": 0.5,
+      "qty": "0.5",
       "dayId": "hergun",
       "updatedAt": 1797422988158
     },
     "hg_22": {
-      "qty": 0.5,
+      "qty": "0.5",
       "dayId": "hergun",
       "updatedAt": 1797422988158
     },
     "hg_23": {
-      "qty": 1.5,
+      "qty": "1.5",
       "dayId": "hergun",
       "updatedAt": 1797422988158
     },
