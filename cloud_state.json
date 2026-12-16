@@ -1,11 +1,11 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-16T12:09:59.267Z",
-  "timestamp": 1797422996141,
+  "exportedAt": "2026-12-16T12:17:49.841Z",
+  "timestamp": 1797423469821,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
-    "cnt_hergun": 1797422988158,
+    "cnt_hergun": 1797423469821,
     "cnt_pazar": 1797177749367,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
@@ -4390,7 +4390,7 @@
     "sd_tavuk_yahni"
   ],
   "dayCountTimestamps": {
-    "hergun": 1797422988158,
+    "hergun": 1797423469821,
     "pazar": 1797177749367,
     "metro": 1794144391783,
     "sali": 1796819904405,
@@ -4456,127 +4456,127 @@
     "hg_1": {
       "qty": "2",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_2": {
       "qty": "0",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_3": {
       "qty": "3",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_4": {
       "qty": "0",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_5": {
       "qty": "3",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_6": {
       "qty": "15",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_7": {
       "qty": "3",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_8": {
       "qty": "2",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_10": {
       "qty": "2",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_13": {
       "qty": "1",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_14": {
       "qty": "0.5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_15": {
       "qty": "0.25",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_16": {
       "qty": "8",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_17": {
       "qty": "25",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_18": {
       "qty": "3",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_19": {
       "qty": "1",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_20": {
       "qty": "0.5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_22": {
       "qty": "0.5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_23": {
       "qty": "1.5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_24": {
       "qty": "0",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_25": {
       "qty": "1",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_27": {
       "qty": "3",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_28": {
       "qty": "1",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_29": {
       "qty": "0",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "hg_30": {
       "qty": "8",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "sl_2": {
       "qty": "3.5",
@@ -4601,42 +4601,42 @@
     "cust_kabak": {
       "qty": "1",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_sili_biber": {
       "qty": "0",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_lime": {
       "qty": "0.5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_portakal": {
       "qty": "0.5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_tiramisu": {
       "qty": "0",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_pismis_dil_fume": {
       "qty": "20",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_sote_jumbo_karides": {
       "qty": "4",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_izgaralanmis_kabak": {
       "qty": "1",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "cust_dana_brisket_fume": {
       "qty": "2.5",
@@ -4916,7 +4916,7 @@
     "cust_patates": {
       "qty": "5",
       "dayId": "hergun",
-      "updatedAt": 1797422988158
+      "updatedAt": 1797423469821
     },
     "pr_3": {
       "qty": "0.25",
