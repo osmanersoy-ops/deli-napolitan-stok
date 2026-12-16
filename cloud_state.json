@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-16T06:51:56.256Z",
-  "timestamp": 1797403915653,
+  "exportedAt": "2026-12-16T06:52:27.073Z",
+  "timestamp": 1797403946921,
   "deviceId": "dev_9s3twk8_mvmwns8g",
   "moduleTimestamps": {
     "cnt_hergun": 1797336983765,
@@ -209,7 +209,7 @@
     "crec": 1797328386663,
     "cnt_persembe": 1796906603000,
     "cl": 1796901082579,
-    "mnt": 1797082243791,
+    "mnt": 1797403946920,
     "prod_cust_eldiven": 1795134187189,
     "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_27": 1795134387306,
@@ -6349,10 +6349,10 @@
       "type": "tamir",
       "urgency": "kisa_zamanda",
       "desc": "evye alti dolabin kapama dili cikti dolap kapali kalmiyor kilitleme misketi bahada",
-      "status": "yeni",
+      "status": "alindi",
       "dateText": "12 Aralık 2026 Cumartesi, 16:30",
       "createdAt": 1797082243790,
-      "updatedAt": 1797082243790
+      "updatedAt": 1797403946920
     },
     {
       "id": "mnt_1796742136592_oj3p",
