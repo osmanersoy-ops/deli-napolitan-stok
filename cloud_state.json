@@ -1,12 +1,12 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-20T12:54:22.532Z",
-  "timestamp": 1797771257290,
+  "exportedAt": "2026-12-20T12:54:40.258Z",
+  "timestamp": 1797771279901,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1797503345677,
-    "cnt_pazar": 1797771256407,
+    "cnt_pazar": 1797771279900,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
     "wsm_pazartesi": 1792967245661,
@@ -2967,7 +2967,7 @@
         "notes": ""
       },
       "cust_hopla_sivi_santi_bitkisel_krema": {
-        "qty": "6",
+        "qty": 5,
         "notes": ""
       },
       "pz_14": {
@@ -3023,7 +3023,7 @@
         "notes": ""
       },
       "sl_8": {
-        "qty": "0",
+        "qty": 3,
         "notes": ""
       },
       "pr_15": {
