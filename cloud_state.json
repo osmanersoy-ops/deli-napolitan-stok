@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-20T12:58:02.039Z",
-  "timestamp": 1797771475591,
+  "exportedAt": "2026-12-20T12:58:08.521Z",
+  "timestamp": 1797771485067,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1797503345677,
@@ -2931,7 +2931,7 @@
         "notes": ""
       },
       "cust_dana_dil_fume": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "pz_1": {
@@ -2979,7 +2979,7 @@
         "notes": ""
       },
       "cust_yaprak_jelatin": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "cust_cubuk_vanilya": {
@@ -3634,7 +3634,7 @@
         "notes": ""
       },
       "cust_dana_dil_fume": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "pz_1": {
@@ -3682,7 +3682,7 @@
         "notes": ""
       },
       "cust_yaprak_jelatin": {
-        "qty": 1.5,
+        "qty": "1.5",
         "notes": ""
       },
       "cust_cubuk_vanilya": {
@@ -4657,7 +4657,7 @@
       "updatedAt": 1797771475591
     },
     "cust_dana_dil_fume": {
-      "qty": 0,
+      "qty": "0",
       "dayId": "pazar",
       "updatedAt": 1797771475591
     },
@@ -4667,7 +4667,7 @@
       "updatedAt": 1797771475591
     },
     "cust_yaprak_jelatin": {
-      "qty": 1.5,
+      "qty": "1.5",
       "dayId": "pazar",
       "updatedAt": 1797771475591
     },
