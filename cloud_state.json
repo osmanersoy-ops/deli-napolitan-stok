@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-21T12:07:17.734Z",
-  "timestamp": 1797854835247,
+  "exportedAt": "2026-12-21T12:07:23.859Z",
+  "timestamp": 1797854843254,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1797854835247,
@@ -2876,7 +2876,7 @@
         "notes": ""
       },
       "hg_22": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "hg_23": {
