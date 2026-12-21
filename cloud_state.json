@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-21T12:18:43.162Z",
-  "timestamp": 1797855519941,
+  "exportedAt": "2026-12-21T12:18:49.434Z",
+  "timestamp": 1797855529426,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1797854893410,
@@ -218,7 +218,7 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1797855519940,
+    "cnt_pazartesi_sarf": 1797855529426,
     "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
@@ -4186,7 +4186,7 @@
       },
       "cust_bulasik_makinesi_konsantre_parlatici": {
         "qty": "18",
-        "notes": "19 litre makina durulama sivisi"
+        "notes": ""
       },
       "cust_kagit_havlu_i_cten_cekmeli": {
         "qty": "11",
@@ -4415,7 +4415,7 @@
     "metro": 1794144391783,
     "sali": 1797424587285,
     "persembe": 1797502950453,
-    "pazartesi_sarf": 1797855490024
+    "pazartesi_sarf": 1797855529426
   },
   "lastProductCounts": {
     "pz_1": {
@@ -4684,29 +4684,29 @@
       "updatedAt": 1797771475591
     },
     "cust_bulasik_makinesi_konsantre_deterjan": {
-      "qty": 5,
+      "qty": "5",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_bulasik_makinesi_konsantre_parlatici": {
       "qty": "18",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_aluminyum_folyo": {
       "qty": "2",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_firin_kagidi": {
       "qty": "1",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_strec_film": {
       "qty": "4",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_buzdolabi_poseti": {
       "qty": "0.5",
@@ -4716,12 +4716,12 @@
     "cust_kagit_havlu_i_cten_cekmeli": {
       "qty": "11",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_sikma_torbasi_krema_torbasi": {
       "qty": "1",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "sl_1": {
       "qty": "4",
@@ -4986,7 +4986,7 @@
     "cust_eldiven": {
       "qty": "1",
       "dayId": "pazartesi_sarf",
-      "updatedAt": 1797855490024
+      "updatedAt": 1797855529426
     },
     "cust_donuk_ispanak": {
       "qty": "1",
