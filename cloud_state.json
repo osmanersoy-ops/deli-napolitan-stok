@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-21T12:13:19.145Z",
-  "timestamp": 1797854909925,
+  "exportedAt": "2026-12-21T12:17:20.877Z",
+  "timestamp": 1797855290547,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1797854893410,
@@ -218,7 +218,7 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1796723896475,
+    "cnt_pazartesi_sarf": 1797855290543,
     "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
@@ -3482,7 +3482,7 @@
         "notes": "19 litre makina durulama sivisi"
       },
       "cust_kagit_havlu_i_cten_cekmeli": {
-        "qty": "8",
+        "qty": 11,
         "notes": ""
       },
       "cust_eldiven": {
