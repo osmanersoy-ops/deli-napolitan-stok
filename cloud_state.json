@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-21T12:18:39.903Z",
-  "timestamp": 1797855519547,
+  "exportedAt": "2026-12-21T12:18:43.162Z",
+  "timestamp": 1797855519941,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1797854893410,
@@ -218,7 +218,7 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1797855519547,
+    "cnt_pazartesi_sarf": 1797855519940,
     "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
@@ -3479,7 +3479,7 @@
       },
       "cust_bulasik_makinesi_konsantre_parlatici": {
         "qty": "18",
-        "notes": "19 "
+        "notes": ""
       },
       "cust_kagit_havlu_i_cten_cekmeli": {
         "qty": "11",
