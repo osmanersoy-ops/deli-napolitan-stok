@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-23T10:48:14.079Z",
-  "timestamp": 1798022892126,
+  "exportedAt": "2026-12-23T10:48:18.742Z",
+  "timestamp": 1798022898138,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1798022826981,
@@ -2840,12 +2840,12 @@
         "notes": "5 adet"
       },
       "hg_18": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "hg_17": {
         "qty": "5",
-        "notes": "Sağlık kötü "
+        "notes": "Sağlık kötü"
       },
       "hg_16": {
         "qty": "7",
@@ -2860,7 +2860,7 @@
         "notes": ""
       },
       "cust_lime": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "cust_portakal": {
@@ -2868,7 +2868,7 @@
         "notes": ""
       },
       "hg_20": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_19": {
@@ -2880,7 +2880,7 @@
         "notes": ""
       },
       "hg_23": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "hg_24": {
@@ -3543,12 +3543,12 @@
         "notes": "5 adet"
       },
       "hg_18": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "hg_17": {
         "qty": "5",
-        "notes": "Sağlık kötü "
+        "notes": "Sağlık kötü"
       },
       "hg_16": {
         "qty": "7",
@@ -3563,7 +3563,7 @@
         "notes": ""
       },
       "cust_lime": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "cust_portakal": {
@@ -3571,7 +3571,7 @@
         "notes": ""
       },
       "hg_20": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "hg_19": {
@@ -3583,7 +3583,7 @@
         "notes": ""
       },
       "hg_23": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "hg_24": {
@@ -4489,7 +4489,7 @@
       "updatedAt": 1798022826981
     },
     "hg_18": {
-      "qty": 3,
+      "qty": "3",
       "dayId": "hergun",
       "updatedAt": 1798022826981
     },
@@ -4499,7 +4499,7 @@
       "updatedAt": 1798022826981
     },
     "hg_20": {
-      "qty": 0.5,
+      "qty": "0.5",
       "dayId": "hergun",
       "updatedAt": 1798022826981
     },
@@ -4509,7 +4509,7 @@
       "updatedAt": 1798022826981
     },
     "hg_23": {
-      "qty": 1,
+      "qty": "1",
       "dayId": "hergun",
       "updatedAt": 1798022826981
     },
@@ -4629,7 +4629,7 @@
       "updatedAt": 1798022826981
     },
     "cust_lime": {
-      "qty": 1,
+      "qty": "1",
       "dayId": "hergun",
       "updatedAt": 1798022826981
     },
