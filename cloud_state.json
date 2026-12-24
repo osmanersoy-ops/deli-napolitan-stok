@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-24T11:06:08.248Z",
-  "timestamp": 1798110367561,
+  "exportedAt": "2026-12-24T11:06:10.482Z",
+  "timestamp": 1798110369440,
   "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1798109769990,
@@ -207,7 +207,7 @@
     "prod_hg_21": 1794358724406,
     "rtag": 1797328386665,
     "crec": 1797328386663,
-    "cnt_persembe": 1798110367560,
+    "cnt_persembe": 1798110369440,
     "cl": 1796901082579,
     "mnt": 1797403946920,
     "prod_cust_eldiven": 1795134187189,
@@ -4107,11 +4107,11 @@
     },
     "persembe": {
       "pr_1": {
-        "qty": "0.25",
+        "qty": "0.5",
         "notes": ""
       },
       "pr_13": {
-        "qty": "8",
+        "qty": "6",
         "notes": ""
       },
       "pr_2": {
@@ -4123,7 +4123,7 @@
         "notes": ""
       },
       "pr_5": {
-        "qty": "0.25",
+        "qty": "0.5",
         "notes": ""
       },
       "pr_6": {
@@ -4131,11 +4131,11 @@
         "notes": ""
       },
       "pr_10": {
-        "qty": "1",
+        "qty": 0,
         "notes": ""
       },
       "pr_11": {
-        "qty": "10",
+        "qty": "9",
         "notes": ""
       },
       "pr_12": {
@@ -4143,11 +4143,11 @@
         "notes": ""
       },
       "pr_14": {
-        "qty": "6",
+        "qty": "4",
         "notes": ""
       },
       "pr_7": {
-        "qty": "0.25",
+        "qty": "0",
         "notes": "1 box"
       },
       "pr_8": {
@@ -4418,7 +4418,7 @@
     "pazar": 1797771475591,
     "metro": 1794144391783,
     "sali": 1797424587285,
-    "persembe": 1797502950453,
+    "persembe": 1798110369440,
     "pazartesi_sarf": 1797855529426
   },
   "lastProductCounts": {
@@ -4608,19 +4608,19 @@
       "updatedAt": 1797424587285
     },
     "pr_1": {
-      "qty": "0.25",
+      "qty": "0.5",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_13": {
-      "qty": "8",
+      "qty": "6",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_2": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "cust_kabak": {
       "qty": "0",
@@ -4880,7 +4880,7 @@
     "pr_8": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "cust_beyaz_sarap_pirinc_sirkesi": {
       "qty": "1",
@@ -4945,47 +4945,47 @@
     "pr_3": {
       "qty": "0.25",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_5": {
-      "qty": "0.25",
+      "qty": "0.5",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_6": {
       "qty": "0.100",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_10": {
-      "qty": "1",
+      "qty": 0,
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_11": {
-      "qty": "15",
-      "dayId": "pazar",
-      "updatedAt": 1797771475591
+      "qty": "9",
+      "dayId": "persembe",
+      "updatedAt": 1798110369440
     },
     "pr_12": {
       "qty": "0.5",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_14": {
-      "qty": "6",
+      "qty": "4",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_7": {
-      "qty": "0.25",
+      "qty": "0",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "pr_15": {
-      "qty": "3",
-      "dayId": "pazar",
-      "updatedAt": 1797771475591
+      "qty": "5",
+      "dayId": "persembe",
+      "updatedAt": 1798110369440
     },
     "cust_eldiven": {
       "qty": "1",
@@ -5000,7 +5000,7 @@
     "pr_9": {
       "qty": "0",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "cust_frenk_maydanoz": {
       "qty": "2",
@@ -5015,7 +5015,7 @@
     "pr_4": {
       "qty": "0",
       "dayId": "persembe",
-      "updatedAt": 1797502950453
+      "updatedAt": 1798110369440
     },
     "sl_35": {
       "qty": "0",
