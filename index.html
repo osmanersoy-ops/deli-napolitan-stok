@@ -8,58 +8,58 @@
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
   <title>Deli Napolitan | Deli Super App</title>
   <meta name="description" content="Deli Napolitan dijital stok sayım, dinamik ürün ekleme ve WhatsApp paylaşım paneli">
-  <meta name="theme-color" content="#991B1B">
+  <meta name="theme-color" content="#F3F5F9">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Deli Napolitan">
   <meta name="application-name" content="Deli Napolitan">
-  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Deli%20Napolitan%20-%20Stok%20%26%20Mutfak%22%2C%22short_name%22%3A%22Deli%20Napolitan%22%2C%22start_url%22%3A%22https%3A%2F%2Fstok.delinapolitan.com%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23FBF9F5%22%2C%22theme_color%22%3A%22%23991B1B%22%7D">
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Deli%20Napolitan%20-%20Stok%20%26%20Mutfak%22%2C%22short_name%22%3A%22Deli%20Napolitan%22%2C%22start_url%22%3A%22https%3A%2F%2Fstok.delinapolitan.com%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23F3F5F9%22%2C%22theme_color%22%3A%22%230F172A%22%7D">
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
 
   <!-- html2canvas for High-Definition PNG generation (deferred to prevent blocking mobile render) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
 
   <style>
     :root {
-      --primary: #991B1B;         /* Deli Napolitan Kırmızı */
-      --primary-dark: #7F1D1D;
-      --primary-light: #B91C1C;
-      --primary-subtle: #FEF2F2;
-      --primary-border: #FCA5A5;
+      --primary: #0F172A;         /* Mobil Ciro Takip Gece Laciverti */
+      --primary-dark: #1E293B;
+      --primary-light: #2563EB;   /* Kraliyet Mavisi Vurgu */
+      --primary-subtle: #F1F5F9;
+      --primary-border: #CBD5E1;
 
-      --accent-green: #15803D;     /* WhatsApp & Onay Yeşili */
-      --accent-green-dark: #166534;
-      --accent-green-light: #DCFCE7;
+      --accent-green: #10B981;     /* Zümrüt Yeşili Vurgu */
+      --accent-green-dark: #059669;
+      --accent-green-light: #ECFDF5;
 
-      --bg-warm: #FBF9F5;         /* Sıcak İtalyan Krem/Bej Arka Plan */
+      --bg-warm: #F3F5F9;         /* Mobil Ciro Takip Ferah Arka Plan */
       --bg-card: #FFFFFF;
-      --bg-alt: #F4EFEB;
+      --bg-alt: #EEF2F6;
 
-      --text-main: #1C1917;
-      --text-muted: #78716C;
-      --text-light: #A8A29E;
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+      --text-light: #94A3B8;
 
-      --border: #E7E0D8;
-      --border-dark: #D6CCC2;
+      --border: rgba(15, 23, 42, 0.08);
+      --border-dark: #CBD5E1;
 
-      --danger-bg: #FEE2E2;       /* Kritik / 0 Vurgusu Kırmızı Arka Plan */
-      --danger-border: #EF4444;   /* Belirgin Kırmızı Çerçeve */
-      --danger-text: #991B1B;     /* Kırmızı Kalın Yazı */
+      --danger-bg: #FEF2F2;
+      --danger-border: #EF4444;
+      --danger-text: #DC2626;
       --danger-pill: #DC2626;
 
-      --radius-sm: 8px;
+      --radius-sm: 10px;
       --radius-md: 14px;
-      --radius-lg: 20px;
-      --radius-xl: 28px;
+      --radius-lg: 18px;
+      --radius-xl: 22px;
 
-      --shadow-sm: 0 1px 3px rgba(40, 20, 15, 0.05);
-      --shadow-md: 0 4px 14px rgba(40, 20, 15, 0.08);
-      --shadow-lg: 0 10px 25px -4px rgba(40, 20, 15, 0.12);
-      --shadow-xl: 0 20px 35px -8px rgba(40, 20, 15, 0.18);
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.06), 0 2px 4px rgba(15, 23, 42, 0.03);
+      --shadow-lg: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --shadow-xl: 0 20px 35px -8px rgba(15, 23, 42, 0.14);
     }
 
     * {
@@ -67,7 +67,7 @@
       margin: 0;
       padding: 0;
       -webkit-tap-highlight-color: transparent;
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
     }
 
     body {
@@ -78,13 +78,15 @@
       display: flex;
       flex-direction: column;
       position: relative;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* Italian Flag Stripe Top Accent */
+    /* Fintech Top Accent */
     .brand-top-stripe {
-      height: 4px;
+      height: 3px;
       width: 100%;
-      background: linear-gradient(90deg, #15803D 0%, #15803D 33.3%, #F5F2EB 33.3%, #F5F2EB 66.6%, #991B1B 66.6%, #991B1B 100%);
+      background: linear-gradient(90deg, #0F172A 0%, #2563EB 50%, #10B981 100%);
       position: relative;
       z-index: 10;
     }
@@ -93,8 +95,8 @@
       width: 100%;
       max-width: 1080px;
       margin: 0 auto;
-      padding: 16px;
-      padding-top: max(16px, env(safe-area-inset-top, 16px));
+      padding: 14px 16px;
+      padding-top: max(14px, env(safe-area-inset-top, 14px));
       padding-left: max(16px, env(safe-area-inset-left, 16px));
       padding-right: max(16px, env(safe-area-inset-right, 16px));
       flex: 1;
@@ -102,12 +104,12 @@
 
     /* APP HEADER */
     .app-header {
-      background: linear-gradient(135deg, #1C1917 0%, #292524 60%, #44403C 100%);
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
       color: #FFFFFF;
-      border-radius: var(--radius-lg);
-      padding: 22px 24px;
-      margin-bottom: 20px;
-      box-shadow: var(--shadow-lg);
+      border-radius: var(--radius-xl);
+      padding: 18px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.08);
       position: relative;
       overflow: hidden;
@@ -116,11 +118,11 @@
     .app-header::after {
       content: '';
       position: absolute;
-      top: -40px;
-      right: -40px;
-      width: 160px;
-      height: 160px;
-      background: radial-gradient(circle, rgba(185, 28, 28, 0.35) 0%, rgba(185, 28, 28, 0) 70%);
+      top: -45px;
+      right: -35px;
+      width: 180px;
+      height: 180px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.22) 0%, rgba(37, 99, 235, 0.1) 45%, rgba(15, 23, 42, 0) 72%);
       border-radius: 50%;
       pointer-events: none;
     }
@@ -143,23 +145,23 @@
 
     .brand-logo-card {
       background: #FFFFFF;
-      border-radius: 12px;
+      border-radius: 13px;
       padding: 6px 14px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
 
     .brand-group:hover .brand-logo-card {
       transform: translateY(-1px);
-      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
     }
 
     .brand-main-logo {
-      height: 38px;
+      height: 36px;
       width: auto;
       max-width: 175px;
       object-fit: contain;
@@ -167,33 +169,33 @@
     }
 
     .brand-title-text .tagline {
-      font-size: 0.88rem;
-      color: #E7E5E4;
-      font-weight: 600;
-      letter-spacing: 0.2px;
+      font-size: 0.92rem;
+      color: #F8FAFC;
+      font-weight: 700;
+      letter-spacing: -0.01em;
     }
 
     .live-clock-card {
       background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border: 1px solid rgba(255, 255, 255, 0.12);
       border-radius: var(--radius-md);
-      padding: 8px 16px;
+      padding: 8px 15px;
       text-align: right;
     }
 
     .live-clock-time {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 800;
-      color: #FEF3C7;
+      color: #34D399;
       font-variant-numeric: tabular-nums;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
 
     .live-clock-date {
-      font-size: 0.78rem;
-      color: #E7E5E4;
+      font-size: 0.76rem;
+      color: #CBD5E1;
       font-weight: 600;
     }
 
@@ -603,11 +605,11 @@
     }
 
     .tool-card {
-      border-left: 6px solid #D97706;
+      border-left: 4px solid #0F172A;
     }
 
     .tool-card:hover {
-      border-color: #B45309;
+      border-color: #2563EB;
     }
 
     .manage-toolbar-card {
@@ -914,14 +916,15 @@
 
     /* COUNT HEADER CARD (Captured in PNG) */
     .count-header-card {
-      background: linear-gradient(135deg, #1C1917 0%, #292524 60%, #44403C 100%);
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
       color: #FFFFFF;
-      border-radius: var(--radius-lg);
-      padding: 24px;
+      border-radius: var(--radius-xl);
+      padding: 22px 24px;
       margin-bottom: 18px;
-      box-shadow: var(--shadow-md);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       position: relative;
+      overflow: hidden;
     }
 
     .count-header-brand-line {
@@ -4003,6 +4006,101 @@
       flex-shrink: 0;
     }
 
+    /* EN ÜSTTE "SAYIMLAR" KUTU BUTONU (MOBİL CİRO TAKİP STİLİ) */
+    .sayimlar-hero-trigger {
+      width: 100%;
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 23, 42, 0.07);
+      border-radius: 18px;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+      text-align: left;
+      margin-top: 4px;
+      margin-bottom: 6px;
+    }
+
+    .sayimlar-hero-trigger:hover {
+      border-color: rgba(15, 23, 42, 0.18);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-1px);
+    }
+
+    .sayimlar-hero-trigger.is-open {
+      border-color: #0F172A;
+      box-shadow: var(--shadow-md);
+    }
+
+    .sayimlar-hero-left {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+    }
+
+    .sayimlar-hero-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.16);
+    }
+
+    .sayimlar-hero-title {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: #0F172A;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .sayimlar-hero-sub {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #64748B;
+      margin-top: 2px;
+    }
+
+    .sayimlar-hero-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .sayimlar-hero-count-pill {
+      background: #ECFDF5;
+      color: #059669;
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .sayimlar-hero-chevron {
+      width: 20px;
+      height: 20px;
+      color: #64748B;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .sayimlar-hero-trigger.is-open .sayimlar-hero-chevron {
+      transform: rotate(90deg);
+      color: #0F172A;
+    }
+
     /* =========================================================
        SHIFT (HAFTALIK VARDİYA PLANI) MODÜLÜ STİLLERİ
        ========================================================= */
@@ -4888,17 +4986,32 @@
     <!-- ============================================== -->
     <main id="dashboardView">
       
-      <h2 class="dashboard-section-title" style="margin-top: 6px;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-          <line x1="16" y1="2" x2="16" y2="6"/>
-          <line x1="8" y1="2" x2="8" y2="6"/>
-          <line x1="3" y1="10" x2="21" y2="10"/>
-        </svg>
-        Sayım Periyodu Seçin
-      </h2>
+      <!-- EN ÜSTTE: SAYIMLAR KUTU BUTONU -->
+      <button type="button" id="btnToggleSayimlarBox" class="sayimlar-hero-trigger" onclick="toggleDashboardSayimlarBox()" aria-expanded="false">
+        <div class="sayimlar-hero-left">
+          <div class="sayimlar-hero-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+              <rect x="9" y="3" width="6" height="4" rx="1"/>
+              <path d="M9 14l2 2 4-4"/>
+            </svg>
+          </div>
+          <div>
+            <div class="sayimlar-hero-title">Sayımlar</div>
+            <div class="sayimlar-hero-sub">Stok sayım listelerini görüntüleyin</div>
+          </div>
+        </div>
+        <div class="sayimlar-hero-right">
+          <span class="sayimlar-hero-count-pill" id="countBadge-sayimlarBox">4 Liste</span>
+          <svg class="sayimlar-hero-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </div>
+      </button>
 
-      <div class="dashboard-grid" id="dashboardCountListsGrid">
+      <!-- SAYIMLAR BUTONUNA BASINCA AÇILAN SAYIM LİSTELERİ -->
+      <div id="dashboardCountListsWrap" style="display: none; margin-top: 12px;">
+        <div class="dashboard-grid" id="dashboardCountListsGrid">
 
         <!-- 1. Hergün Sayımı -->
         <div class="count-card-group">
@@ -5021,9 +5134,10 @@
         </div>
 
       </div>
+      </div>
 
       <!-- DÖKÜMAN MERKEZİ BÖLÜMÜ -->
-      <h2 class="dashboard-section-title" style="margin-top: 32px;">
+      <h2 class="dashboard-section-title" style="margin-top: 24px;">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
           <polyline points="14 2 14 8 20 8"/>
@@ -11636,6 +11750,11 @@
         countListsBadge.textContent = `${listIds.length} Sayım Listesi`;
       }
 
+      const sayimlarBoxBadge = document.getElementById('countBadge-sayimlarBox');
+      if (sayimlarBoxBadge) {
+        sayimlarBoxBadge.textContent = `${listIds.length} Liste`;
+      }
+
       const allCountBadge = document.getElementById('countBadge-allProducts');
       if (allCountBadge) {
         allCountBadge.textContent = `${getAllProducts().length} Ürün`;
@@ -11685,6 +11804,17 @@
     /* =========================================================
        3. NAVIGATION: DASHBOARD <-> COUNT VIEW <-> MANAGE VIEW
        ========================================================= */
+    function toggleDashboardSayimlarBox(forceState) {
+      const wrap = document.getElementById('dashboardCountListsWrap');
+      const btn = document.getElementById('btnToggleSayimlarBox');
+      if (!wrap || !btn) return;
+      const isOpen = wrap.style.display !== 'none';
+      const nextOpen = (typeof forceState === 'boolean') ? forceState : !isOpen;
+      wrap.style.display = nextOpen ? 'block' : 'none';
+      btn.classList.toggle('is-open', nextOpen);
+      btn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+    }
+
     function switchView(viewId) {
       const views = ['dashboardView', 'countView', 'staticCountHistoryView', 'manageProductsView', 'countListsManageView', 'maintenanceRequestsView', 'overtimeView', 'openingRoutineView', 'closingRoutineView', 'suppliersManageView', 'recipesView', 'recipeBolonezView', 'recipeMercimekView', 'recipeCreateView', 'recipeCustomDetailView', 'bigaDoughView', 'doughTempCalcView', 'orderSuppliersView', 'supplierOrderView', 'staffMealsView', 'staffMealsEditView', 'staffDishesView', 'shiftView', 'shiftEditView', 'shiftEmployeesView'];
       const targetId = (viewId && views.includes(viewId)) ? viewId : 'dashboardView';
