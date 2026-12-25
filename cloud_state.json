@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-25T20:44:44.785Z",
-  "timestamp": 1798231484614,
+  "exportedAt": "2026-12-25T20:45:38.786Z",
+  "timestamp": 1798231538723,
   "deviceId": "dev_5yxsqly_mvle6qpu",
   "moduleTimestamps": {
     "cnt_hergun": 1798201193670,
@@ -209,7 +209,7 @@
     "crec": 1797328386663,
     "cnt_persembe": 1798110369440,
     "cl": 1796901082579,
-    "mnt": 1797403946920,
+    "mnt": 1798231538723,
     "prod_cust_eldiven": 1795134187189,
     "prod_cust_donuk_ispanak": 1796651443053,
     "prod_hg_27": 1795134387306,
@@ -6422,10 +6422,10 @@
       "type": "malzeme",
       "urgency": "kisa_zamanda",
       "desc": "kurek askisini yenileyelim",
-      "status": "hazirlaniyor",
+      "status": "tamamlandi",
       "dateText": "5 Aralık 2026 Cumartesi, 20:46",
       "createdAt": 1796492766299,
-      "updatedAt": 1796931008599
+      "updatedAt": 1798231538723
     },
     {
       "id": "mnt_1795615204990_evlx",
