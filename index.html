@@ -5134,6 +5134,25 @@
         </div>
 
       </div>
+
+      <!-- Sayımlar Altında En Altta: Metro Sayımı -->
+      <div style="margin-top: 14px;">
+        <article class="count-card" onclick="openCountView('metro')" title="Metro Market Ürünleri Sayımı" style="min-height: auto; padding: 12px 16px;">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <span class="card-badge badge-metro" style="margin-bottom:0;">METRO</span>
+            <h3 class="card-title" style="margin:0; font-size:1.05rem;">🚚 Metro Sayımı</h3>
+          </div>
+          <div class="card-footer">
+            <span class="item-count" id="countBadge-metro">0 Ürün</span>
+            <span style="display:inline-flex; align-items:center; gap:4px;">
+              Sayımı Başlat
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </span>
+          </div>
+        </article>
+      </div>
       </div>
 
       <!-- DÖKÜMAN MERKEZİ BÖLÜMÜ -->
@@ -5149,16 +5168,6 @@
       </h2>
 
       <div class="metro-recipes-grid">
-
-        <!-- 1. Metro Sayımı Butonu -->
-        <button type="button" class="btn-compact-count" onclick="openCountView('metro')" title="Metro Market Ürünleri Sayımı">
-          <span class="compact-count-icon">🚚</span>
-          <span class="compact-count-title">Metro Sayımı</span>
-          <span class="compact-count-badge" id="countBadge-metro">0 Ürün</span>
-          <svg class="compact-count-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <polyline points="9 18 15 12 9 6"/>
-          </svg>
-        </button>
 
         <!-- 2. Biga v2 ve Hamur Mix Butonu -->
         <button type="button" class="btn-compact-count" onclick="openBigaDoughView()" title="Biga V2 Reçetesi, Hamur Hesaplayıcı ve Miks Prosedürü">
@@ -11752,7 +11761,7 @@
 
       const sayimlarBoxBadge = document.getElementById('countBadge-sayimlarBox');
       if (sayimlarBoxBadge) {
-        sayimlarBoxBadge.textContent = `${listIds.length} Liste`;
+        sayimlarBoxBadge.textContent = `${listIds.length + 1} Liste`;
       }
 
       const allCountBadge = document.getElementById('countBadge-allProducts');
