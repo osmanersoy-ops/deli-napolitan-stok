@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-30T12:44:51.137Z",
-  "timestamp": 1798634690783,
+  "exportedAt": "2026-12-30T12:45:18.007Z",
+  "timestamp": 1798634717654,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1798634649502,
@@ -136,7 +136,7 @@
     "cat": 1796981708772,
     "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1798634690783,
+    "cnt_sali": 1798634717654,
     "cnt_metro": 1794144391783,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
@@ -3052,11 +3052,11 @@
     },
     "sali": {
       "sl_2": {
-        "qty": "0.5",
+        "qty": 1,
         "notes": ""
       },
       "sl_1": {
-        "qty": 12,
+        "qty": 14,
         "notes": ""
       },
       "sl_3": {
