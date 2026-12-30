@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-30T14:18:30.540Z",
-  "timestamp": 1798640310187,
+  "exportedAt": "2026-12-30T14:18:35.995Z",
+  "timestamp": 1798640315390,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1798634649502,
@@ -3204,7 +3204,7 @@
         "notes": ""
       },
       "cust_beyaz_sarap_pirinc_sirkesi": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": ""
       },
       "sl_10": {
