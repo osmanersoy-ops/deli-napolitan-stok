@@ -1,11 +1,11 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-30T12:43:00.321Z",
-  "timestamp": 1798634579716,
+  "exportedAt": "2026-12-30T12:43:04.565Z",
+  "timestamp": 1798634584209,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
-    "cnt_hergun": 1798634573579,
+    "cnt_hergun": 1798634584209,
     "cnt_pazar": 1798380279991,
     "rst_hergun": 1794144128904,
     "rst_pazar": 1793557180407,
@@ -2924,7 +2924,7 @@
         "notes": "Yarım box"
       },
       "cust_patates": {
-        "qty": "6",
+        "qty": 5,
         "notes": ""
       }
     },
