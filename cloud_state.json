@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-30T14:16:23.294Z",
-  "timestamp": 1798640182939,
+  "exportedAt": "2026-12-30T14:16:29.803Z",
+  "timestamp": 1798640189197,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1798634649502,
@@ -3072,7 +3072,7 @@
         "notes": ""
       },
       "sl_6": {
-        "qty": 1,
+        "qty": "1",
         "notes": "6 paket 900gr total"
       },
       "sl_7": {
