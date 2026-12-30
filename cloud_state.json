@@ -1,9 +1,9 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-30T14:34:52.708Z",
-  "timestamp": 1798641292350,
-  "deviceId": "dev_irn623d_mw0oagq7",
+  "exportedAt": "2026-12-30T14:50:12.691Z",
+  "timestamp": 1798642212087,
+  "deviceId": "dev_hfy98gs_mvtnpxbq",
   "moduleTimestamps": {
     "cnt_hergun": 1798634649502,
     "cnt_pazar": 1798380279991,
@@ -134,10 +134,8 @@
     "prod_hg_31": 1792969299230,
     "prod": 1796981708772,
     "cat": 1796981708772,
-    "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "rst_sali": 1793811787129,
     "cnt_sali": 1798641292350,
-    "cnt_metro": 1794144391783,
     "shf_emp_baha_pazartesi": 1793820260701,
     "shf_emp_baha_sali": 1793904518689,
     "shf_emp_baha_carsamba": 1793904518689,
@@ -180,6 +178,7 @@
     "shf_emp_begum_cuma": 1793904518689,
     "shf_emp_begum_cumartesi": 1794179537864,
     "shf_emp_begum_pazar": 1793904518689,
+    "shf": 1798033178288,
     "shf_emp_alican_pazartesi": 1797151337772,
     "shf_emp_alican_sali": 1795422051455,
     "shf_emp_alican_carsamba": 1797151349902,
@@ -194,14 +193,15 @@
     "shf_emp_ali_cuma": 1797151495443,
     "shf_emp_ali_cumartesi": 1798033113521,
     "shf_emp_ali_pazar": 1798033167575,
-    "shf_emp_ozge_pazartesi": 1793877135627,
-    "shf_emp_ozge_sali": 1793877135627,
-    "shf_emp_ozge_carsamba": 1793877135627,
-    "shf_emp_ozge_persembe": 1793877135627,
-    "shf_emp_ozge_cuma": 1793877135627,
-    "shf_emp_ozge_cumartesi": 1793877135627,
-    "shf_emp_ozge_pazar": 1793877135627,
-    "shf": 1798033178288,
+    "shf_emp_ozge_pazartesi": 1795603203028,
+    "shf_emp_ozge_sali": 1795603249396,
+    "shf_emp_ozge_carsamba": 1795603218787,
+    "shf_emp_ozge_persembe": 1795603225723,
+    "shf_emp_ozge_cuma": 1795603230971,
+    "shf_emp_ozge_cumartesi": 1795603234920,
+    "shf_emp_ozge_pazar": 1795603237529,
+    "cnt_metro": 1794144391783,
+    "prod_cust_i_likli_kemik_stok_suyu": 1794359199028,
     "prod_cust_patates": 1794358779227,
     "prod_hg_26": 1794358192908,
     "prod_hg_21": 1794358724406,
@@ -218,10 +218,10 @@
     "prod_hg_28": 1795134406404,
     "prod_hg_25": 1795134419488,
     "prod_hg_30": 1795134424639,
-    "cnt_pazartesi_sarf": 1797855529426,
     "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
+    "cnt_pazartesi_sarf": 1797855529426,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -2653,16 +2653,16 @@
       "days": []
     },
     "cust_donuk_ispanak": {
-      "name": "Donuk Ispanak",
-      "unit": "KG",
       "category": "-18 Stoğu",
-      "days": [
-        "sali"
-      ],
+      "supplierId": "sup_1791988183271",
       "supplierIds": [
         "sup_1791988183271"
       ],
-      "supplierId": "sup_1791988183271"
+      "unit": "KG",
+      "name": "Donuk Ispanak",
+      "days": [
+        "sali"
+      ]
     },
     "cust_frenk_sogan": {
       "category": "Baharatlar ve Taze Otlar",
@@ -3129,7 +3129,7 @@
       },
       "sl_21": {
         "qty": "0.5",
-        "notes": "1 "
+        "notes": "1"
       },
       "sl_22": {
         "qty": "11",
@@ -3445,6 +3445,10 @@
       },
       "cust_cubuk_vanilya": {
         "qty": "1",
+        "notes": ""
+      },
+      "sl_35": {
+        "qty": "0",
         "notes": ""
       },
       "cust_taze_kekik": {
@@ -6197,36 +6201,36 @@
     "emp_ozge": {
       "pazartesi": {
         "isOff": false,
-        "start": "11:00",
-        "end": "21:00"
+        "start": "10:30",
+        "end": "20:30"
       },
       "sali": {
         "isOff": false,
-        "start": "11:00",
-        "end": "21:00"
+        "start": "10:30",
+        "end": "20:30"
       },
       "carsamba": {
-        "isOff": false,
+        "isOff": true,
         "start": "11:00",
         "end": "21:00"
       },
       "persembe": {
         "isOff": false,
-        "start": "11:00",
-        "end": "21:00"
+        "start": "10:30",
+        "end": "20:30"
       },
       "cuma": {
-        "isOff": false,
+        "isOff": true,
         "start": "11:00",
         "end": "21:00"
       },
       "cumartesi": {
-        "isOff": false,
+        "isOff": true,
         "start": "11:00",
         "end": "21:00"
       },
       "pazar": {
-        "isOff": false,
+        "isOff": true,
         "start": "11:00",
         "end": "21:00"
       }
