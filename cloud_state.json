@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2026-12-30T14:18:18.544Z",
-  "timestamp": 1798640298191,
+  "exportedAt": "2026-12-30T14:18:24.432Z",
+  "timestamp": 1798640303818,
   "deviceId": "dev_irn623d_mw0oagq7",
   "moduleTimestamps": {
     "cnt_hergun": 1798634649502,
@@ -3116,7 +3116,7 @@
         "notes": ""
       },
       "sl_17": {
-        "qty": 1,
+        "qty": "1",
         "notes": ""
       },
       "sl_19": {
@@ -3160,7 +3160,7 @@
         "notes": "Hepsinden bir tam şişe"
       },
       "sl_32": {
-        "qty": 3,
+        "qty": "3",
         "notes": ""
       },
       "sl_33": {
