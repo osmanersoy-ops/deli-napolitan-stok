@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T11:34:42.864Z",
-  "timestamp": 1798803281941,
+  "exportedAt": "2027-01-01T11:34:47.699Z",
+  "timestamp": 1798803287339,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -220,7 +220,7 @@
     "prod": 1796981708772,
     "cat": 1796981708772,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1798803281941,
+    "cnt_sali": 1798803287339,
     "cnt_persembe": 1798110369440,
     "cnt_metro": 1794144391783,
     "cnt_pazartesi_sarf": 1797855529426,
@@ -3133,8 +3133,8 @@
         "notes": ""
       },
       "sl_25": {
-        "qty": "",
-        "notes": "1 gastro dolu"
+        "qty": "1",
+        "notes": "gastro dolu"
       },
       "sl_26": {
         "qty": "0.5",
