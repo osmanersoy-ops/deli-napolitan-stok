@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T11:34:55.589Z",
-  "timestamp": 1798803294979,
+  "exportedAt": "2027-01-01T11:35:11.500Z",
+  "timestamp": 1798803311145,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -220,7 +220,7 @@
     "prod": 1796981708772,
     "cat": 1796981708772,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1798803291019,
+    "cnt_sali": 1798803311145,
     "cnt_persembe": 1798110369440,
     "cnt_metro": 1794144391783,
     "cnt_pazartesi_sarf": 1797855529426,
@@ -3165,7 +3165,7 @@
         "notes": ""
       },
       "cust_beyaz_sarimsak_puresi": {
-        "qty": "1.5",
+        "qty": 2,
         "notes": ""
       },
       "cust_i_likli_kemik_stok_suyu": {
