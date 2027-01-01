@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T11:29:36.105Z",
-  "timestamp": 1798802975751,
+  "exportedAt": "2027-01-01T11:29:42.974Z",
+  "timestamp": 1798802982367,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -220,7 +220,7 @@
     "prod": 1796981708772,
     "cat": 1796981708772,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1798802975750,
+    "cnt_sali": 1798802982312,
     "cnt_persembe": 1798110369440,
     "cnt_metro": 1794144391783,
     "cnt_pazartesi_sarf": 1797855529426,
@@ -3061,11 +3061,11 @@
         "notes": "1.250gr"
       },
       "sl_5": {
-        "qty": 0,
+        "qty": "0",
         "notes": ""
       },
       "sl_6": {
-        "qty": 1.5,
+        "qty": 1,
         "notes": "6 paket 900gr total"
       },
       "sl_7": {
