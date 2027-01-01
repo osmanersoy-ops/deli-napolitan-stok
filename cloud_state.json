@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T13:16:01.269Z",
-  "timestamp": 1798809360930,
+  "exportedAt": "2027-01-01T13:16:04.400Z",
+  "timestamp": 1798809364092,
   "deviceId": "dev_xkmdxfa_mwrysg4x",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -217,7 +217,7 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "shf": 1798809360917,
+    "shf": 1798809364080,
     "cnt_pazartesi_sarf": 1797855529426,
     "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
@@ -227,7 +227,7 @@
     "shf_emp_ali_firat_carsamba": 1795603735976,
     "shf_emp_ali_firat_persembe": 1795603739625,
     "shf_emp_ali_firat_cuma": 1798809347006,
-    "shf_emp_ali_firat_cumartesi": 1798809360917,
+    "shf_emp_ali_firat_cumartesi": 1798809364080,
     "shf_emp_ali_firat_pazar": 1797151567188,
     "shf_emp_eren_pazartesi": 1798689003038,
     "shf_emp_eren_sali": 1798689009092,
@@ -6222,7 +6222,7 @@
       },
       "cumartesi": {
         "isOff": false,
-        "start": "11:30",
+        "start": "12:30",
         "end": "22:30"
       },
       "pazar": {
@@ -6272,7 +6272,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1798809360917,
+  "shiftTimestamp": 1798809364080,
   "countLists": [
     {
       "id": "hergun",
