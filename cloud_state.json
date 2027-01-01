@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T13:14:58.321Z",
-  "timestamp": 1798809296035,
+  "exportedAt": "2027-01-01T13:15:29.995Z",
+  "timestamp": 1798809329646,
   "deviceId": "dev_xkmdxfa_mwrysg4x",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -207,8 +207,8 @@
     "shf_emp_ali_sali": 1798688908036,
     "shf_emp_ali_carsamba": 1798688921297,
     "shf_emp_ali_persembe": 1795422064776,
-    "shf_emp_ali_cuma": 1798809070152,
-    "shf_emp_ali_cumartesi": 1798809296025,
+    "shf_emp_ali_cuma": 1798809329636,
+    "shf_emp_ali_cumartesi": 1798809298788,
     "shf_emp_ali_pazar": 1798809130908,
     "shf_emp_ozge_pazartesi": 1795603203028,
     "shf_emp_ozge_sali": 1795603249396,
@@ -217,7 +217,7 @@
     "shf_emp_ozge_cuma": 1795603230971,
     "shf_emp_ozge_cumartesi": 1795603234920,
     "shf_emp_ozge_pazar": 1795603237529,
-    "shf": 1798809296025,
+    "shf": 1798809329636,
     "cnt_pazartesi_sarf": 1797855529426,
     "ot": 1796975878391,
     "rdoc_acilis": 1796900247219,
@@ -6181,12 +6181,12 @@
       "cuma": {
         "isOff": false,
         "start": "11:30",
-        "end": "20:30"
+        "end": "21:30"
       },
       "cumartesi": {
         "isOff": false,
         "start": "11:30",
-        "end": "22:30"
+        "end": "21:30"
       },
       "pazar": {
         "isOff": false,
@@ -6272,7 +6272,7 @@
   "deletedShiftEmployeeIds": [
     "emp_ozge"
   ],
-  "shiftTimestamp": 1798809296025,
+  "shiftTimestamp": 1798809329636,
   "countLists": [
     {
       "id": "hergun",
