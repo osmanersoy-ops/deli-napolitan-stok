@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T11:34:51.374Z",
-  "timestamp": 1798803291020,
+  "exportedAt": "2027-01-01T11:34:55.589Z",
+  "timestamp": 1798803294979,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -3133,7 +3133,7 @@
         "notes": ""
       },
       "sl_25": {
-        "qty": 0.5,
+        "qty": "0.5",
         "notes": "Yarım gastro dolu"
       },
       "sl_26": {
