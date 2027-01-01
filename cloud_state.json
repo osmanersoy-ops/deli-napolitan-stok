@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T11:32:34.233Z",
-  "timestamp": 1798803153876,
+  "exportedAt": "2027-01-01T11:32:36.302Z",
+  "timestamp": 1798803156189,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -220,7 +220,7 @@
     "prod": 1796981708772,
     "cat": 1796981708772,
     "rst_sali": 1793811787129,
-    "cnt_sali": 1798803153876,
+    "cnt_sali": 1798803156189,
     "cnt_persembe": 1798110369440,
     "cnt_metro": 1794144391783,
     "cnt_pazartesi_sarf": 1797855529426,
@@ -3150,7 +3150,7 @@
       },
       "sl_31": {
         "qty": 2,
-        "notes": "Hepsinden bir tam ş"
+        "notes": ""
       },
       "sl_32": {
         "qty": "3",
