@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-01T11:36:49.455Z",
-  "timestamp": 1798803408848,
+  "exportedAt": "2027-01-01T11:36:55.872Z",
+  "timestamp": 1798803415263,
   "deviceId": "dev_p4yr5zk_mxvukmyc",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -3129,7 +3129,7 @@
         "notes": "4ü Tellioğlu"
       },
       "sl_23": {
-        "qty": 2,
+        "qty": "2",
         "notes": ""
       },
       "sl_25": {
