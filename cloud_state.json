@@ -1,8 +1,8 @@
 {
   "version": 2,
   "appName": "Deli Napolitan Stok",
-  "exportedAt": "2027-01-02T09:35:40.812Z",
-  "timestamp": 1798882539038,
+  "exportedAt": "2027-01-02T09:36:03.585Z",
+  "timestamp": 1798882563241,
   "deviceId": "dev_99uzb4t_mvpnpi3a",
   "moduleTimestamps": {
     "cnt_hergun": 1798802780489,
@@ -221,7 +221,7 @@
     "rdoc_acilis": 1796900247219,
     "rdoc_kapanis": 1796434565312,
     "cnt_pazartesi_sarf": 1797855529426,
-    "ot": 1798882527718,
+    "ot": 1798882560635,
     "shf_emp_ali_firat_pazartesi": 1795603727803,
     "shf_emp_ali_firat_sali": 1795603731970,
     "shf_emp_ali_firat_carsamba": 1795603735976,
@@ -6457,7 +6457,19 @@
   "deletedMaintenanceRequestIds": [
     "mnt_1794836394855_e8gr"
   ],
-  "overtimeRecords": [],
+  "overtimeRecords": [
+    {
+      "id": "ot_1798882560634_ykwt",
+      "employeeName": "mehmet kemal yeşilyurt",
+      "day": 1,
+      "month": "Ocak",
+      "hours": 1,
+      "minutes": 0,
+      "isRead": false,
+      "createdAt": 1798882560634,
+      "updatedAt": 1798882560634
+    }
+  ],
   "deletedOvertimeRecordIds": [
     "ot_1795434372862_ajtv",
     "ot_1795434406512_1c63",
